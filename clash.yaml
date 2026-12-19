@@ -1,11 +1,3153 @@
 mixed-port: 7890
 allow-lan: false
 mode: rule
-proxies: []
+log-level: info
+proxies:
+- name: 🇯🇵 日本 01
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 02
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇸🇬 新加坡 01
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 03
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇸🇬 新加坡 02
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇹🇼 台湾 01
+  server: 136.176.200.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇯🇵 日本 04
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 05
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 06
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 01
+  server: 176.126.192.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 02
+  server: 31.59.70.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇻🇳 越南 01
+  type: vless
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  udp: true
+- type: ss
+  name: 🇧🇩 孟加拉 01
+  server: 155.117.215.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 03
+  server: 76.9.109.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 04
+  server: 67.220.73.211
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 05
+  server: 76.9.109.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 06
+  server: 40.27.216.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 07
+  server: 140.150.199.42
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 08
+  server: 40.27.216.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇺🇸 美国 09
+  type: ss
+  server: 23.175.145.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 10
+  server: 66.163.125.167
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 11
+  server: 216.106.182.111
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 12
+  server: 169.197.141.8
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 13
+  server: 31.56.102.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 14
+  server: 172.111.38.237
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇮🇳 印度 01
+  server: 155.117.141.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  name: 🇺🇸 美国 15
+  server: 76.9.109.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 16
+  server: 173.232.182.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇨🇦 加拿大 01
+  server: 178.93.212.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇼 台湾 02
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+- name: 🇩🇪 德国 01
+  type: ss
+  server: 151.242.31.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: trojan
+  name: 🇯🇵 日本 07
+  server: logical-kodiak.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  servername: logical-kodiak.otter826.click
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- type: ss
+  name: 🇨🇦 加拿大 02
+  server: 178.93.212.216
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇩🇪 德国 02
+  server: 64.204.147.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 01
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: 🇨🇭 瑞士 01
+  type: ss
+  server: 186.190.215.25
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 08
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇬🇧 英国 02
+  type: ss
+  server: 172.99.190.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 瑞士 02
+  type: ss
+  server: 23.166.88.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 01
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- type: ss
+  name: 🇩🇪 德国 03
+  server: 64.204.147.225
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇬🇧 英国 03
+  server: 82.153.62.108
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 01
+  type: ss
+  server: 178.92.58.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 01
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇦🇹 奥地利 01
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇬🇧 英国 04
+  type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇺🇦 乌克兰 01
+  server: 188.191.111.49
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇮🇹 意大利 02
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇳🇱 荷兰 02
+  type: ss
+  server: 89.222.112.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇨🇦 加拿大 03
+  server: 178.93.212.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇮🇹 意大利 03
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 04
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 05
+  type: vmess
+  server: 176.126.194.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: ss
+  name: 🇪🇸 西班牙 01
+  server: 93.177.115.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇮🇹 意大利 05
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇬🇧 英国 06
+  server: 158.173.134.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 04
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 17
+  server: 79.110.53.42
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇯🇵 日本 09
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: ss
+  name: 🇪🇸 西班牙 02
+  server: 93.177.115.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇪 瑞典 01
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇨🇦 加拿大 05
+  server: 178.93.212.144
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 18
+  server: 139.64.164.118
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇬🇧 英国 07
+  server: 82.153.233.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 19
+  server: 173.232.182.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 20
+  server: 173.249.164.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇺🇸 美国 21
+  server: 76.9.109.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: trojan
+  name: 🇯🇵 日本 10
+  server: 94.177.131.173
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  servername: logical-kodiak.otter826.click
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- type: ss
+  name: 🇺🇸 美国 22
+  server: 76.9.109.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 23
+  server: 40.27.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 24
+  server: 176.126.194.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  name: 🇯🇵 日本 11
+  server: 82.47.148.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇨🇦 加拿大 06
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 25
+  server: 45.43.192.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  name: 🇺🇸 美国 26
+  server: 176.116.34.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 27
+  server: 176.126.194.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇨🇭 瑞士 03
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vmess
+  name: 🇨🇦 加拿大 07
+  server: 178.93.212.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇦 乌克兰 02
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vmess
+  name: 🇺🇸 美国 28
+  server: 176.126.194.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇩🇪 德国 04
+  server: 64.204.147.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 29
+  server: 23.175.145.150
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 02
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 08
+  type: ss
+  server: 149.7.16.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 03
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 30
+  server: 172.111.38.151
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇩🇪 德国 05
+  server: 64.204.147.252
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 31
+  server: 173.232.182.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vmess
+  name: 🇨🇦 加拿大 08
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇪🇸 西班牙 03
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇨🇭 瑞士 04
+  type: ss
+  server: 82.153.233.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 32
+  server: 45.86.50.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇪 瑞典 02
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇳 印度 02
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- type: vmess
+  name: 🇺🇸 美国 33
+  server: 173.232.182.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 34
+  server: 45.86.50.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 35
+  server: 173.232.182.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 36
+  server: 45.43.206.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国 37
+  type: vmess
+  server: 68.67.199.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: ss
+  name: 🇨🇦 加拿大 09
+  server: 178.93.212.225
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 38
+  server: 176.116.32.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  name: 🇺🇸 美国 39
+  server: 40.27.216.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇲🇽 墨西哥 01
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  name: 🇺🇸 美国 40
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇺🇸 美国 41
+  server: 173.232.182.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇬🇧 英国 09
+  server: 82.153.62.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇨🇦 加拿大 10
+  server: 178.93.212.162
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 42
+  server: 68.67.199.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇮 芬兰 01
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 43
+  server: 40.27.216.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇺🇸 美国 44
+  type: vless
+  server: 40.27.216.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: 🇨🇭 瑞士 05
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 03
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇺🇸 美国 45
+  server: 173.232.201.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  name: 🇨🇦 加拿大 11
+  server: 178.93.212.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇩🇪 德国 06
+  server: 64.204.147.108
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇨🇦 加拿大 12
+  server: 178.93.212.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 46
+  server: 68.67.199.205
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  name: 🇺🇸 美国 47
+  server: 40.27.216.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 48
+  server: 173.232.182.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇲🇽 墨西哥 02
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇺🇸 美国 49
+  server: 45.43.206.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 英国 10
+  type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 11
+  type: ss
+  server: 172.99.190.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 04
+  type: ss
+  server: 217.217.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇱🇹 立陶宛 01
+  server: 87.86.208.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  name: 🇳🇱 荷兰 05
+  server: 217.217.212.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇺🇸 美国 50
+  server: 173.232.182.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇪🇸 西班牙 04
+  server: 93.177.115.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 51
+  server: 173.232.182.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇪🇸 西班牙 05
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vmess
+  name: 🇨🇦 加拿大 13
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vless
+  name: 🇬🇧 英国 12
+  server: 87.85.245.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  name: 🇺🇸 美国 52
+  server: 40.27.216.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇨🇦 加拿大 14
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 53
+  server: 176.126.194.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇬🇧 英国 13
+  server: 82.153.62.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇨🇦 加拿大 15
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇫🇮 芬兰 02
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- type: vmess
+  name: 🇨🇦 加拿大 16
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 54
+  server: 176.126.194.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇸 美国 55
+  server: 172.111.38.129
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇸🇬 新加坡 03
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇩🇪 德国 07
+  server: 158.173.140.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 美国 56
+  server: 76.9.109.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇺🇦 乌克兰 03
+  server: 188.191.111.19
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇵🇹 葡萄牙 01
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇺🇸 美国 57
+  server: 176.126.194.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  name: 🇨🇦 加拿大 17
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: ss
+  name: 🇮🇹 意大利 06
+  server: 202.50.253.119
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 14
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇩🇪 德国 08
+  server: 151.242.31.144
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: vless
+  name: 🇺🇸 美国 58
+  server: 68.67.199.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  name: 🇬🇧 英国 15
+  server: 82.153.62.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇮🇹 意大利 07
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: 🇮🇹 意大利 08
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇭 瑞士 06
+  type: ss
+  server: 23.166.88.147
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 04
+  type: vmess
+  server: 167.17.64.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇺🇸 美国 59
+  server: 76.9.109.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 12
+  type: ss
+  server: 8.216.9.151
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: '[roosterkid] 🇯🇵[openproxylist.com] ss-JP (23) | 2330ms'
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- cipher: aes-256-gcm
+  delay: 596
+  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_007c00b8 | 776ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52 | 735ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] 🇮🇹 意大利 | ITA 5 | 743ms'
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ae9a4420 | 797ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5cba2fba | 868ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-it5734.shopingggg.ir
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2 | 802ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f | 1031ms'
+  password: null
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 1024ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- type: vless
+  name: '[free18] 🇸🇪_瑞典 (3) | 1131ms'
+  server: 136.148.219.215
+  port: 443
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: samtalsrum.mooo.com
+  sni: samtalsrum.mooo.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+- name: '[freeSub] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f | 1072ms'
+  password: ''
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[ermaozi] NL_speednode_0021 | 913ms'
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7d00483b | 3483ms'
+  port: 443
+  server: 137.175.22.89
+  skip-cert-verify: true
+  sni: 137.175.22.89
+  tls: true
+  type: http
+- name: '[freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_61998187 | 1055ms'
+  port: 443
+  server: 137.175.22.40
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[ermaozi] 🇺🇸 美国 | USA 30 | 826ms'
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
+- name: '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655 | 1745ms'
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  sni: 213.109.163.119
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alpn:
+  - h2
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+  name: '[freeSub] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_77f973aa | 2014ms'
+  network: grpc
+  port: 443
+  server: 222.167.237.236
+  servername: tansy-crest.cdn.cachefleet.com
+  tls: true
+  type: vless
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  x-toolall-mihomo: true
+- name: '[zhuhaiuk] HK - zhuhai.uk | 2716ms'
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[freeSub] D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f | 741ms'
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  type: http
+  username: fQ67Dpe5dU
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms'
+  password: ''
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d629b5bf | 1044ms'
+  port: 443
+  server: 137.175.22.41
+  skip-cert-verify: true
+  tls: true
+  type: http
+- type: vless
+  name: '[free18] 🇪🇪_爱沙尼亚 | 2917ms'
+  server: 6ae0866f.fi23.hopnode.icu
+  port: 443
+  uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
+  udp: true
+  tls: true
+  servername: 6ae0866f.fi23.hopnode.icu
+  sni: 6ae0866f.fi23.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
+    short-id: 235fd2228a7b1a19
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_73f56ac2 | 2729ms'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  server: 89.150.40.253
+  servername: c2a3fcg.de27.hopnode.icu
+  tls: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  x-toolall-mihomo: true
+- name: '[ermaozi] DK_speednode_0004 | 1683ms'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] 🇩🇪DE_2|1.5MB/s | 1003ms'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908 | 905ms'
+  password: null
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[ermaozi] NL_speednode_0022 | 1055ms'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] NL_speednode_0020 | 883ms'
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- type: vless
+  name: '[free18] 🇳🇱_荷兰 | 950ms'
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  sni: c2a3fcg.de27.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c562dcb3 | 1127ms'
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486 | 960ms'
+  password: null
+  port: 443
+  server: fan.365747.xyz
+  sni: fan.365747.xyz
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_ee888bf4 | 1159ms'
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_d823ea6c | 1152ms'
+  port: 443
+  server: 141.94.16.250
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_0dc67707 | 974ms'
+  password: null
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sni: 84.17.47.147
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c | 1004ms'
+  port: 443
+  server: 51.158.243.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 2722ms'
+  port: 443
+  server: fan.571589.xyz
+  tls: true
+  type: http
+- name: '[freeSub] C🟠🇲🇽hos_dokng.com_b092a0c0 | 2505ms'
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.82
+  type: socks5
+  username: Tek2x6av
+- type: vless
+  name: '[free18] 🇺🇸_美国 (4) | 1411ms'
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  sni: 8cc3e3t.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d | 1454ms'
+  password: ''
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  name: '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_f66e3105 | 1790ms'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  server: a67a39g.us12.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '[freeSub] C🟠🇺🇸hos[🤖🎵🎮✈️]_dokng.com_d8223035 | 2244ms'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇭🇰hos[🔮🧩📺🎵]_dokng.com_8653efaf | 1629ms'
+  password: x
+  port: 7167
+  server: by-us-fmt-5-edge-3.bringyour.com
+  tls: true
+  type: http
+  username: 06H4KQ5RQ6HSBBEJON8G3PSKMT75797JRD796EAOFJD2RQMSA520DPPTV4
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '[freeSub] A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970 | 3959ms'
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  x-toolall-mihomo: true
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 1610ms'
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7167
+  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
+  password: x
+  tls: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6 | 2861ms'
+  password: null
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  type: http
+  username: null
+- client-fingerprint: firefox
+  name: '[freeSub] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_59c078f5 | 1449ms'
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms'
+  password: ''
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇵🇱hos[🤖💬🔮🎵]_dokng.com_975fe49e | 2659ms'
+  password: None
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms'
+  password: null
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[ermaozi] DK_speednode_0005 | 1282ms'
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_e42a580a | 2544ms'
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_a19214b2 | 1074ms'
+  password: freeuser1
+  port: 9251
+  server: fr012.freeconnect.link
+  tls: true
+  type: http
+  username: freeuser1
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[freeSub] D🔴🇨🇾hos[🤖💬🔮🧩]_dokng.com_cd25abbe | 2318ms'
+  port: 443
+  reality-opts:
+    public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
+    short-id: 288eaa92
+  server: 185.177.73.146
+  servername: www.apple.com
+  tls: true
+  type: vless
+  uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms'
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_beaebbc0 | 1510ms'
+  password: null
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[ermaozi] 🇳🇱 荷兰 | NLD 7 | 1536ms'
+  server: 196.240.4.22
+  port: 443
+  type: vless
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  tls: true
+  alpn:
+  - h2
+  servername: 4c922a45.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+  udp: true
+- name: '[ermaozi] NL_speednode_0019 | 1078ms'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[zhuhaiuk] US - zhuhai.uk 02 | 2064ms'
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: '[freeSub] C🟠🇺🇸hos[🎞️🐙]_dokng.com_2ac030ca | 2155ms'
+  port: 2011
+  server: 207.246.121.28
+  type: http
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms'
+  password: ''
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- type: trojan
+  name: '[free18] 🇺🇸_美国 (2) | 1489ms'
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497 | 2617ms'
+  password: null
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[zhuhaiuk] NL - zhuhai.uk 02 | 1231ms'
+  type: http
+  server: 45.11.56.133
+  port: 443
+  tls: true
+  sni: 45.11.56.133
+  skip-cert-verify: true
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 1198ms'
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.161
+  type: socks5
+  username: Tek2x6av
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_aff234ef | 1168ms'
+  password: null
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  sni: 51.159.225.197
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms'
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms'
+  password: null
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] U⚪🏳️ukn_dokng.com_445b01af | 2126ms'
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  type: socks5
+  username: Tek2x6av
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 1300ms'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  type: socks5
+  username: UBXich0K
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 | 3513ms'
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d | 1782ms'
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇪🇪hos[🤖💬🔮🧩]_dokng.com_74292904 | 1472ms'
+  password: x
+  port: 7161
+  server: crisp.bringyour.com
+  tls: true
+  type: http
+  username: 06H2MA7MSEJF15OH2NS0S9OJCFD29EOUGCP0IG1E5FNIHFRLIE3OM04O9S
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms'
+  password: null
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 3450ms'
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.245
+  type: socks5
+  username: ks878449260d
+- name: '[freeSub] D🔴🇻🇳hos[💬]_dokng.com_8b68a714 | 1782ms'
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.236
+  type: socks5
+  username: qT46DZLv
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5 | 2022ms'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  tls: true
+  type: http
+  username: testuser1
+- name: '[freeSub] D🔴🇩🇪hos[🤖💬🔮📺]_dokng.com_73137a44 | 1799ms'
+  password: x
+  port: 7149
+  server: by-us-fmt-5-edge-3.bringyour.com
+  tls: true
+  type: http
+  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261 | 1651ms'
+  password: null
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  sni: 193.176.84.33
+  tls: true
+  type: http
+  username: null
+- name: '[zhuhaiuk] NL - zhuhai.uk 05 | 3145ms'
+  type: http
+  server: 89.150.35.94
+  port: 443
+  username: null
+  password: null
+  tls: true
+  sni: 89.150.35.94
+  skip-cert-verify: true
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_a8a9e262 | 2622ms'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.30
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '[freeSub] A+🟢🇺🇸mob_dokng.com_67802e55 | 1032ms'
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  type: socks5
+  username: uqywawrz
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703 | 1733ms'
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_671daf54 | 1446ms'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  type: socks5
+  username: UBXich0K
+- auth: 41edb44c8e
+  name: '[ermaozi] 🇷🇺RU_1|3.2MB/s | 1822ms'
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  type: hysteria2
+- name: '[freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 1250ms'
+  password: x
+  port: 7119
+  server: by-us-fmt-5-edge-1.bringyour.com
+  tls: true
+  type: http
+  username: 06H4KQSBI29CHR78HMFHTGG791LIIHDT5NEJTF6OJ047GSKR5025K3CJB0
+- name: '[zhuhaiuk] TH - zhuhai.uk 03 | 3731ms'
+  type: socks5
+  server: 45.201.36.125
+  port: 62000
+  username: y2stTQnf
+  password: wj2sNvDu
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947 | 3096ms'
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: '[roosterkid] 🇩🇪[openproxylist.com] vless-DE (8) | 3213ms'
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  encryption: none
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms'
+  password: null
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇮🇹hos[🤖💬🧩🎵]_dokng.com_bfab1e82 | 3012ms'
+  password: x
+  port: 7137
+  server: by-us-fmt-5-edge-7.bringyour.com
+  tls: true
+  type: http
+  username: 06H2RO8NUAKI51JQ8PL0QC225Q738CM718ECEM2J7C3LLMID66OESAOLVG
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0c9de1a9 | 1614ms'
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[freeSub] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_af80b5cd | 3196ms'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  server: 212.2.36.103
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇦🇺hos[🤖💬📺🎵]_dokng.com_4dd9a4c9 | 3424ms'
+  password: x
+  port: 7161
+  server: fireside.bringyour.com
+  sni: fireside.bringyour.com
+  tls: true
+  type: http
+  username: 06H2M616LS02CVKTJJE204EKUUNBOOVCH421D3H63UGUPK86NMNJKN5FBS
+- name: '[ermaozi] DK_speednode_0006 | 993ms'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[zhuhaiuk] TH - zhuhai.uk | 2232ms'
+  type: socks5
+  server: 102.129.139.97
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+  name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e49a43e6 | 1911ms'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  server: 153.56.230.6
+  servername: 0592efg.us8.h1clayd.click
+  tls: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇧🇷hos[🤖💬🎵🎮]_dokng.com_8a3c94dd | 1818ms'
+  port: 443
+  server: 134.65.17.77
+  skip-cert-verify: true
+  sni: 134.65.17.77
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇺🇸hos_dokng.com_034ba6dd | 2687ms'
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+- name: '[ermaozi] 🇳🇱 荷兰 | NLD 4 | 2753ms'
+  server: 196.240.4.23
+  port: 443
+  type: vless
+  uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
+  tls: true
+  alpn:
+  - h2
+  servername: 0a6d793d.ferrin.uk
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+  udp: true
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_a87f03d8 | 2567ms'
+  password: x
+  port: 7167
+  server: by-us-fmt-5-edge-7.bringyour.com
+  tls: true
+  type: http
+  username: 06H2VJ5R9054RIN1GB81QNMUJBQGLHNVM8TN7VJJQJ72H8EAEAF2536634
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_441fecdf | 2625ms'
+  password: fAgE2jqK
+  port: 42000
+  server: 151.246.108.69
+  type: socks5
+  username: h87527jJ
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms'
+  password: ''
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms'
+  password: null
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] A🟢🇺🇸res[🐙]_dokng.com_0e9eade7 | 1809ms'
+  password: 8ad5eunh3y35
+  port: 44445
+  server: brd.superproxy.io
+  type: http
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-95.135.11.3
+- type: vless
+  name: '[free18] 🇷🇺_俄罗斯 (2) | 2247ms'
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  sni: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b | 1244ms'
+  password: null
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇧🇬hos[🤖💬🔮🧩]_dokng.com_709b57a8 | 1145ms'
+  password: None
+  port: 443
+  server: 185.94.192.210
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇮🇸hos[🤖💬🔮🧩]_dokng.com_9012fd65 | 1625ms'
+  password: x
+  port: 7119
+  server: crisp.bringyour.com
+  tls: true
+  type: http
+  username: 06H2QQG2IJFD145ICVRO2SA3VAPO58G0GVT161T7ET2PNF75SJOLT0NED4
+- name: '[freeSub] A🟢🇧🇷res_dokng.com_3cee7f45 | 2317ms'
+  password: vvz1ivmx
+  port: 44000
+  server: 186.233.6.210
+  type: socks5
+  username: u5b8terq
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: '[freeSub] U⚪🏳️ukn[🔮🎮✈️🐙]_dokng.com_416420d7 | 3433ms'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  server: 199.19.77.70
+  servername: ec5a2bg.es2.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_bf81894b | 3224ms'
+  password: 1pB7HV6u
+  port: 42000
+  server: 151.246.109.158
+  type: socks5
+  username: AJ3d9gJw
+- client-fingerprint: chrome
+  name: '[freeSub] D🔴🇬🇧hos[🤖💬🔮🎵]_dokng.com_34f770f2 | 2862ms'
+  network: ws
+  port: 443
+  server: 194.147.173.117
+  servername: uk1.connectsuite.org
+  tls: true
+  type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    path: /cdn-cgi/ws
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[📺]_dokng.com_8e0f16b9 | 3408ms'
+  password: Elysia20009=
+  port: 8001
+  server: disp.oxylabs.io
+  type: socks5
+  username: user-disp_7bfce1e5
+- type: vless
+  name: '[free18] 🇳🇱_荷兰 (10) | 3986ms'
+  server: 13.141.51.162
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  sni: 55661dt.nl9.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- alterId: 0
+  cipher: auto
+  name: '[freeSub] C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_97d00c95 | 2229ms'
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      host: avgobeat.org
+    path: /linkvws
+- type: vless
+  name: '[free18] 🇸🇨_塞舌尔 (15) | 1558ms'
+  server: 196.196.148.234
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: true
+  servername: a67a39g.us12.safetunn.shop
+  sni: a67a39g.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
 proxy-groups:
-  - name: PROXY
-    type: select
-    proxies:
-      - DIRECT
+- name: PROXY
+  type: select
+  proxies:
+  - AUTO
+  - 🇯🇵 日本 01
+  - 🇯🇵 日本 02
+  - 🇸🇬 新加坡 01
+  - 🇯🇵 日本 03
+  - 🇸🇬 新加坡 02
+  - 🇹🇼 台湾 01
+  - 🇯🇵 日本 04
+  - 🇯🇵 日本 05
+  - 🇯🇵 日本 06
+  - 🇺🇸 美国 01
+  - 🇺🇸 美国 02
+  - 🇻🇳 越南 01
+  - 🇧🇩 孟加拉 01
+  - 🇺🇸 美国 03
+  - 🇺🇸 美国 04
+  - 🇺🇸 美国 05
+  - 🇺🇸 美国 06
+  - 🇺🇸 美国 07
+  - 🇺🇸 美国 08
+  - 🇺🇸 美国 09
+  - 🇺🇸 美国 10
+  - 🇺🇸 美国 11
+  - 🇺🇸 美国 12
+  - 🇺🇸 美国 13
+  - 🇺🇸 美国 14
+  - 🇮🇳 印度 01
+  - 🇺🇸 美国 15
+  - 🇺🇸 美国 16
+  - 🇨🇦 加拿大 01
+  - 🇹🇼 台湾 02
+  - 🇩🇪 德国 01
+  - 🇯🇵 日本 07
+  - 🇨🇦 加拿大 02
+  - 🇩🇪 德国 02
+  - 🇬🇧 英国 01
+  - 🇨🇭 瑞士 01
+  - 🇯🇵 日本 08
+  - 🇬🇧 英国 02
+  - 🇨🇭 瑞士 02
+  - 🇳🇱 荷兰 01
+  - 🇩🇪 德国 03
+  - 🇬🇧 英国 03
+  - 🇫🇷 法国 01
+  - 🇮🇹 意大利 01
+  - 🇦🇹 奥地利 01
+  - 🇬🇧 英国 04
+  - 🇺🇦 乌克兰 01
+  - 🇮🇹 意大利 02
+  - 🇳🇱 荷兰 02
+  - 🇨🇦 加拿大 03
+  - 🇮🇹 意大利 03
+  - 🇮🇹 意大利 04
+  - 🇬🇧 英国 05
+  - 🇪🇸 西班牙 01
+  - 🇮🇹 意大利 05
+  - 🇬🇧 英国 06
+  - 🇨🇦 加拿大 04
+  - 🇺🇸 美国 17
+  - 🇯🇵 日本 09
+  - 🇪🇸 西班牙 02
+  - 🇸🇪 瑞典 01
+  - 🇨🇦 加拿大 05
+  - 🇺🇸 美国 18
+  - 🇬🇧 英国 07
+  - 🇺🇸 美国 19
+  - 🇺🇸 美国 20
+  - 🇺🇸 美国 21
+  - 🇯🇵 日本 10
+  - 🇺🇸 美国 22
+  - 🇺🇸 美国 23
+  - 🇺🇸 美国 24
+  - 🇯🇵 日本 11
+  - 🇨🇦 加拿大 06
+  - 🇺🇸 美国 25
+  - 🇺🇸 美国 26
+  - 🇺🇸 美国 27
+  - 🇨🇭 瑞士 03
+  - 🇨🇦 加拿大 07
+  - 🇺🇦 乌克兰 02
+  - 🇺🇸 美国 28
+  - 🇩🇪 德国 04
+  - 🇺🇸 美国 29
+  - 🇫🇷 法国 02
+  - 🇬🇧 英国 08
+  - 🇳🇱 荷兰 03
+  - 🇺🇸 美国 30
+  - 🇩🇪 德国 05
+  - 🇺🇸 美国 31
+  - 🇨🇦 加拿大 08
+  - 🇪🇸 西班牙 03
+  - 🇨🇭 瑞士 04
+  - 🇺🇸 美国 32
+  - 🇸🇪 瑞典 02
+  - 🇮🇳 印度 02
+  - 🇺🇸 美国 33
+  - 🇺🇸 美国 34
+  - 🇺🇸 美国 35
+  - 🇺🇸 美国 36
+  - 🇺🇸 美国 37
+  - 🇨🇦 加拿大 09
+  - 🇺🇸 美国 38
+  - 🇺🇸 美国 39
+  - 🇲🇽 墨西哥 01
+  - 🇺🇸 美国 40
+  - 🇺🇸 美国 41
+  - 🇬🇧 英国 09
+  - 🇨🇦 加拿大 10
+  - 🇺🇸 美国 42
+  - 🇫🇮 芬兰 01
+  - 🇺🇸 美国 43
+  - 🇺🇸 美国 44
+  - 🇨🇭 瑞士 05
+  - 🇫🇷 法国 03
+  - 🇺🇸 美国 45
+  - 🇨🇦 加拿大 11
+  - 🇩🇪 德国 06
+  - 🇨🇦 加拿大 12
+  - 🇺🇸 美国 46
+  - 🇺🇸 美国 47
+  - 🇺🇸 美国 48
+  - 🇲🇽 墨西哥 02
+  - 🇺🇸 美国 49
+  - 🇬🇧 英国 10
+  - 🇬🇧 英国 11
+  - 🇳🇱 荷兰 04
+  - 🇱🇹 立陶宛 01
+  - 🇳🇱 荷兰 05
+  - 🇺🇸 美国 50
+  - 🇪🇸 西班牙 04
+  - 🇺🇸 美国 51
+  - 🇪🇸 西班牙 05
+  - 🇨🇦 加拿大 13
+  - 🇬🇧 英国 12
+  - 🇺🇸 美国 52
+  - 🇨🇦 加拿大 14
+  - 🇺🇸 美国 53
+  - 🇬🇧 英国 13
+  - 🇨🇦 加拿大 15
+  - 🇫🇮 芬兰 02
+  - 🇨🇦 加拿大 16
+  - 🇺🇸 美国 54
+  - 🇺🇸 美国 55
+  - 🇸🇬 新加坡 03
+  - 🇩🇪 德国 07
+  - 🇺🇸 美国 56
+  - 🇺🇦 乌克兰 03
+  - 🇵🇹 葡萄牙 01
+  - 🇺🇸 美国 57
+  - 🇨🇦 加拿大 17
+  - 🇮🇹 意大利 06
+  - 🇬🇧 英国 14
+  - 🇩🇪 德国 08
+  - 🇺🇸 美国 58
+  - 🇬🇧 英国 15
+  - 🇮🇹 意大利 07
+  - 🇮🇹 意大利 08
+  - 🇨🇭 瑞士 06
+  - 🇫🇷 法国 04
+  - 🇺🇸 美国 59
+  - 🇯🇵 日本 12
+  - '[roosterkid] 🇯🇵[openproxylist.com] ss-JP (23) | 2330ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_007c00b8 | 776ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52 | 735ms'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 5 | 743ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ae9a4420 | 797ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5cba2fba | 868ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2 | 802ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f | 1031ms'
+  - '[freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 1024ms'
+  - '[free18] 🇸🇪_瑞典 (3) | 1131ms'
+  - '[freeSub] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f | 1072ms'
+  - '[ermaozi] NL_speednode_0021 | 913ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7d00483b | 3483ms'
+  - '[freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_61998187 | 1055ms'
+  - '[ermaozi] 🇺🇸 美国 | USA 30 | 826ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655 | 1745ms'
+  - '[freeSub] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_77f973aa | 2014ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 2716ms'
+  - '[freeSub] D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f | 741ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d629b5bf | 1044ms'
+  - '[free18] 🇪🇪_爱沙尼亚 | 2917ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_73f56ac2 | 2729ms'
+  - '[ermaozi] DK_speednode_0004 | 1683ms'
+  - '[ermaozi] 🇩🇪DE_2|1.5MB/s | 1003ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908 | 905ms'
+  - '[ermaozi] NL_speednode_0022 | 1055ms'
+  - '[ermaozi] NL_speednode_0020 | 883ms'
+  - '[free18] 🇳🇱_荷兰 | 950ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c562dcb3 | 1127ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486 | 960ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_ee888bf4 | 1159ms'
+  - '[freeSub] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_d823ea6c | 1152ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_0dc67707 | 974ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c | 1004ms'
+  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 2722ms'
+  - '[freeSub] C🟠🇲🇽hos_dokng.com_b092a0c0 | 2505ms'
+  - '[free18] 🇺🇸_美国 (4) | 1411ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d | 1454ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_f66e3105 | 1790ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖🎵🎮✈️]_dokng.com_d8223035 | 2244ms'
+  - '[freeSub] D🔴🇭🇰hos[🔮🧩📺🎵]_dokng.com_8653efaf | 1629ms'
+  - '[freeSub] A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970 | 3959ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1610ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6 | 2861ms'
+  - '[freeSub] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_59c078f5 | 1449ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms'
+  - '[freeSub] D🔴🇵🇱hos[🤖💬🔮🎵]_dokng.com_975fe49e | 2659ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms'
+  - '[ermaozi] DK_speednode_0005 | 1282ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_e42a580a | 2544ms'
+  - '[freeSub] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_a19214b2 | 1074ms'
+  - '[freeSub] D🔴🇨🇾hos[🤖💬🔮🧩]_dokng.com_cd25abbe | 2318ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_beaebbc0 | 1510ms'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 7 | 1536ms'
+  - '[ermaozi] NL_speednode_0019 | 1078ms'
+  - '[zhuhaiuk] US - zhuhai.uk 02 | 2064ms'
+  - '[freeSub] C🟠🇺🇸hos[🎞️🐙]_dokng.com_2ac030ca | 2155ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms'
+  - '[free18] 🇺🇸_美国 (2) | 1489ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497 | 2617ms'
+  - '[zhuhaiuk] NL - zhuhai.uk 02 | 1231ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 1198ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_aff234ef | 1168ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms'
+  - '[freeSub] U⚪🏳️ukn_dokng.com_445b01af | 2126ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 1300ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 | 3513ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d | 1782ms'
+  - '[freeSub] D🔴🇪🇪hos[🤖💬🔮🧩]_dokng.com_74292904 | 1472ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 3450ms'
+  - '[freeSub] D🔴🇻🇳hos[💬]_dokng.com_8b68a714 | 1782ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5 | 2022ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮📺]_dokng.com_73137a44 | 1799ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261 | 1651ms'
+  - '[zhuhaiuk] NL - zhuhai.uk 05 | 3145ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_a8a9e262 | 2622ms'
+  - '[freeSub] A+🟢🇺🇸mob_dokng.com_67802e55 | 1032ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703 | 1733ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_671daf54 | 1446ms'
+  - '[ermaozi] 🇷🇺RU_1|3.2MB/s | 1822ms'
+  - '[freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 1250ms'
+  - '[zhuhaiuk] TH - zhuhai.uk 03 | 3731ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947 | 3096ms'
+  - '[roosterkid] 🇩🇪[openproxylist.com] vless-DE (8) | 3213ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🧩🎵]_dokng.com_bfab1e82 | 3012ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0c9de1a9 | 1614ms'
+  - '[freeSub] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_af80b5cd | 3196ms'
+  - '[freeSub] D🔴🇦🇺hos[🤖💬📺🎵]_dokng.com_4dd9a4c9 | 3424ms'
+  - '[ermaozi] DK_speednode_0006 | 993ms'
+  - '[zhuhaiuk] TH - zhuhai.uk | 2232ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e49a43e6 | 1911ms'
+  - '[freeSub] D🔴🇧🇷hos[🤖💬🎵🎮]_dokng.com_8a3c94dd | 1818ms'
+  - '[freeSub] D🔴🇺🇸hos_dokng.com_034ba6dd | 2687ms'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 4 | 2753ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_a87f03d8 | 2567ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_441fecdf | 2625ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms'
+  - '[freeSub] A🟢🇺🇸res[🐙]_dokng.com_0e9eade7 | 1809ms'
+  - '[free18] 🇷🇺_俄罗斯 (2) | 2247ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b | 1244ms'
+  - '[freeSub] D🔴🇧🇬hos[🤖💬🔮🧩]_dokng.com_709b57a8 | 1145ms'
+  - '[freeSub] D🔴🇮🇸hos[🤖💬🔮🧩]_dokng.com_9012fd65 | 1625ms'
+  - '[freeSub] A🟢🇧🇷res_dokng.com_3cee7f45 | 2317ms'
+  - '[freeSub] U⚪🏳️ukn[🔮🎮✈️🐙]_dokng.com_416420d7 | 3433ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_bf81894b | 3224ms'
+  - '[freeSub] D🔴🇬🇧hos[🤖💬🔮🎵]_dokng.com_34f770f2 | 2862ms'
+  - '[freeSub] D🔴🇺🇸hos[📺]_dokng.com_8e0f16b9 | 3408ms'
+  - '[free18] 🇳🇱_荷兰 (10) | 3986ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_97d00c95 | 2229ms'
+  - '[free18] 🇸🇨_塞舌尔 (15) | 1558ms'
+- name: AUTO
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇯🇵 日本 01
+  - 🇯🇵 日本 02
+  - 🇸🇬 新加坡 01
+  - 🇯🇵 日本 03
+  - 🇸🇬 新加坡 02
+  - 🇹🇼 台湾 01
+  - 🇯🇵 日本 04
+  - 🇯🇵 日本 05
+  - 🇯🇵 日本 06
+  - 🇺🇸 美国 01
+  - 🇺🇸 美国 02
+  - 🇻🇳 越南 01
+  - 🇧🇩 孟加拉 01
+  - 🇺🇸 美国 03
+  - 🇺🇸 美国 04
+  - 🇺🇸 美国 05
+  - 🇺🇸 美国 06
+  - 🇺🇸 美国 07
+  - 🇺🇸 美国 08
+  - 🇺🇸 美国 09
+  - 🇺🇸 美国 10
+  - 🇺🇸 美国 11
+  - 🇺🇸 美国 12
+  - 🇺🇸 美国 13
+  - 🇺🇸 美国 14
+  - 🇮🇳 印度 01
+  - 🇺🇸 美国 15
+  - 🇺🇸 美国 16
+  - 🇨🇦 加拿大 01
+  - 🇹🇼 台湾 02
+  - 🇩🇪 德国 01
+  - 🇯🇵 日本 07
+  - 🇨🇦 加拿大 02
+  - 🇩🇪 德国 02
+  - 🇬🇧 英国 01
+  - 🇨🇭 瑞士 01
+  - 🇯🇵 日本 08
+  - 🇬🇧 英国 02
+  - 🇨🇭 瑞士 02
+  - 🇳🇱 荷兰 01
+  - 🇩🇪 德国 03
+  - 🇬🇧 英国 03
+  - 🇫🇷 法国 01
+  - 🇮🇹 意大利 01
+  - 🇦🇹 奥地利 01
+  - 🇬🇧 英国 04
+  - 🇺🇦 乌克兰 01
+  - 🇮🇹 意大利 02
+  - 🇳🇱 荷兰 02
+  - 🇨🇦 加拿大 03
+  - 🇮🇹 意大利 03
+  - 🇮🇹 意大利 04
+  - 🇬🇧 英国 05
+  - 🇪🇸 西班牙 01
+  - 🇮🇹 意大利 05
+  - 🇬🇧 英国 06
+  - 🇨🇦 加拿大 04
+  - 🇺🇸 美国 17
+  - 🇯🇵 日本 09
+  - 🇪🇸 西班牙 02
+  - 🇸🇪 瑞典 01
+  - 🇨🇦 加拿大 05
+  - 🇺🇸 美国 18
+  - 🇬🇧 英国 07
+  - 🇺🇸 美国 19
+  - 🇺🇸 美国 20
+  - 🇺🇸 美国 21
+  - 🇯🇵 日本 10
+  - 🇺🇸 美国 22
+  - 🇺🇸 美国 23
+  - 🇺🇸 美国 24
+  - 🇯🇵 日本 11
+  - 🇨🇦 加拿大 06
+  - 🇺🇸 美国 25
+  - 🇺🇸 美国 26
+  - 🇺🇸 美国 27
+  - 🇨🇭 瑞士 03
+  - 🇨🇦 加拿大 07
+  - 🇺🇦 乌克兰 02
+  - 🇺🇸 美国 28
+  - 🇩🇪 德国 04
+  - 🇺🇸 美国 29
+  - 🇫🇷 法国 02
+  - 🇬🇧 英国 08
+  - 🇳🇱 荷兰 03
+  - 🇺🇸 美国 30
+  - 🇩🇪 德国 05
+  - 🇺🇸 美国 31
+  - 🇨🇦 加拿大 08
+  - 🇪🇸 西班牙 03
+  - 🇨🇭 瑞士 04
+  - 🇺🇸 美国 32
+  - 🇸🇪 瑞典 02
+  - 🇮🇳 印度 02
+  - 🇺🇸 美国 33
+  - 🇺🇸 美国 34
+  - 🇺🇸 美国 35
+  - 🇺🇸 美国 36
+  - 🇺🇸 美国 37
+  - 🇨🇦 加拿大 09
+  - 🇺🇸 美国 38
+  - 🇺🇸 美国 39
+  - 🇲🇽 墨西哥 01
+  - 🇺🇸 美国 40
+  - 🇺🇸 美国 41
+  - 🇬🇧 英国 09
+  - 🇨🇦 加拿大 10
+  - 🇺🇸 美国 42
+  - 🇫🇮 芬兰 01
+  - 🇺🇸 美国 43
+  - 🇺🇸 美国 44
+  - 🇨🇭 瑞士 05
+  - 🇫🇷 法国 03
+  - 🇺🇸 美国 45
+  - 🇨🇦 加拿大 11
+  - 🇩🇪 德国 06
+  - 🇨🇦 加拿大 12
+  - 🇺🇸 美国 46
+  - 🇺🇸 美国 47
+  - 🇺🇸 美国 48
+  - 🇲🇽 墨西哥 02
+  - 🇺🇸 美国 49
+  - 🇬🇧 英国 10
+  - 🇬🇧 英国 11
+  - 🇳🇱 荷兰 04
+  - 🇱🇹 立陶宛 01
+  - 🇳🇱 荷兰 05
+  - 🇺🇸 美国 50
+  - 🇪🇸 西班牙 04
+  - 🇺🇸 美国 51
+  - 🇪🇸 西班牙 05
+  - 🇨🇦 加拿大 13
+  - 🇬🇧 英国 12
+  - 🇺🇸 美国 52
+  - 🇨🇦 加拿大 14
+  - 🇺🇸 美国 53
+  - 🇬🇧 英国 13
+  - 🇨🇦 加拿大 15
+  - 🇫🇮 芬兰 02
+  - 🇨🇦 加拿大 16
+  - 🇺🇸 美国 54
+  - 🇺🇸 美国 55
+  - 🇸🇬 新加坡 03
+  - 🇩🇪 德国 07
+  - 🇺🇸 美国 56
+  - 🇺🇦 乌克兰 03
+  - 🇵🇹 葡萄牙 01
+  - 🇺🇸 美国 57
+  - 🇨🇦 加拿大 17
+  - 🇮🇹 意大利 06
+  - 🇬🇧 英国 14
+  - 🇩🇪 德国 08
+  - 🇺🇸 美国 58
+  - 🇬🇧 英国 15
+  - 🇮🇹 意大利 07
+  - 🇮🇹 意大利 08
+  - 🇨🇭 瑞士 06
+  - 🇫🇷 法国 04
+  - 🇺🇸 美国 59
+  - 🇯🇵 日本 12
+  - '[roosterkid] 🇯🇵[openproxylist.com] ss-JP (23) | 2330ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_007c00b8 | 776ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52 | 735ms'
+  - '[ermaozi] 🇮🇹 意大利 | ITA 5 | 743ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ae9a4420 | 797ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5cba2fba | 868ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2 | 802ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f | 1031ms'
+  - '[freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 1024ms'
+  - '[free18] 🇸🇪_瑞典 (3) | 1131ms'
+  - '[freeSub] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f | 1072ms'
+  - '[ermaozi] NL_speednode_0021 | 913ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7d00483b | 3483ms'
+  - '[freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_61998187 | 1055ms'
+  - '[ermaozi] 🇺🇸 美国 | USA 30 | 826ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655 | 1745ms'
+  - '[freeSub] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_77f973aa | 2014ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 2716ms'
+  - '[freeSub] D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f | 741ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d629b5bf | 1044ms'
+  - '[free18] 🇪🇪_爱沙尼亚 | 2917ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_73f56ac2 | 2729ms'
+  - '[ermaozi] DK_speednode_0004 | 1683ms'
+  - '[ermaozi] 🇩🇪DE_2|1.5MB/s | 1003ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908 | 905ms'
+  - '[ermaozi] NL_speednode_0022 | 1055ms'
+  - '[ermaozi] NL_speednode_0020 | 883ms'
+  - '[free18] 🇳🇱_荷兰 | 950ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c562dcb3 | 1127ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486 | 960ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_ee888bf4 | 1159ms'
+  - '[freeSub] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_d823ea6c | 1152ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_0dc67707 | 974ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c | 1004ms'
+  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 2722ms'
+  - '[freeSub] C🟠🇲🇽hos_dokng.com_b092a0c0 | 2505ms'
+  - '[free18] 🇺🇸_美国 (4) | 1411ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d | 1454ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_f66e3105 | 1790ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖🎵🎮✈️]_dokng.com_d8223035 | 2244ms'
+  - '[freeSub] D🔴🇭🇰hos[🔮🧩📺🎵]_dokng.com_8653efaf | 1629ms'
+  - '[freeSub] A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970 | 3959ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1610ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6 | 2861ms'
+  - '[freeSub] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_59c078f5 | 1449ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms'
+  - '[freeSub] D🔴🇵🇱hos[🤖💬🔮🎵]_dokng.com_975fe49e | 2659ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms'
+  - '[ermaozi] DK_speednode_0005 | 1282ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_e42a580a | 2544ms'
+  - '[freeSub] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_a19214b2 | 1074ms'
+  - '[freeSub] D🔴🇨🇾hos[🤖💬🔮🧩]_dokng.com_cd25abbe | 2318ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_beaebbc0 | 1510ms'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 7 | 1536ms'
+  - '[ermaozi] NL_speednode_0019 | 1078ms'
+  - '[zhuhaiuk] US - zhuhai.uk 02 | 2064ms'
+  - '[freeSub] C🟠🇺🇸hos[🎞️🐙]_dokng.com_2ac030ca | 2155ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms'
+  - '[free18] 🇺🇸_美国 (2) | 1489ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497 | 2617ms'
+  - '[zhuhaiuk] NL - zhuhai.uk 02 | 1231ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 1198ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_aff234ef | 1168ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms'
+  - '[freeSub] U⚪🏳️ukn_dokng.com_445b01af | 2126ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 1300ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 | 3513ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d | 1782ms'
+  - '[freeSub] D🔴🇪🇪hos[🤖💬🔮🧩]_dokng.com_74292904 | 1472ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 3450ms'
+  - '[freeSub] D🔴🇻🇳hos[💬]_dokng.com_8b68a714 | 1782ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5 | 2022ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮📺]_dokng.com_73137a44 | 1799ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261 | 1651ms'
+  - '[zhuhaiuk] NL - zhuhai.uk 05 | 3145ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_a8a9e262 | 2622ms'
+  - '[freeSub] A+🟢🇺🇸mob_dokng.com_67802e55 | 1032ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703 | 1733ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_671daf54 | 1446ms'
+  - '[ermaozi] 🇷🇺RU_1|3.2MB/s | 1822ms'
+  - '[freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 1250ms'
+  - '[zhuhaiuk] TH - zhuhai.uk 03 | 3731ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947 | 3096ms'
+  - '[roosterkid] 🇩🇪[openproxylist.com] vless-DE (8) | 3213ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🧩🎵]_dokng.com_bfab1e82 | 3012ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0c9de1a9 | 1614ms'
+  - '[freeSub] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_af80b5cd | 3196ms'
+  - '[freeSub] D🔴🇦🇺hos[🤖💬📺🎵]_dokng.com_4dd9a4c9 | 3424ms'
+  - '[ermaozi] DK_speednode_0006 | 993ms'
+  - '[zhuhaiuk] TH - zhuhai.uk | 2232ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e49a43e6 | 1911ms'
+  - '[freeSub] D🔴🇧🇷hos[🤖💬🎵🎮]_dokng.com_8a3c94dd | 1818ms'
+  - '[freeSub] D🔴🇺🇸hos_dokng.com_034ba6dd | 2687ms'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 4 | 2753ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_a87f03d8 | 2567ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_441fecdf | 2625ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms'
+  - '[freeSub] A🟢🇺🇸res[🐙]_dokng.com_0e9eade7 | 1809ms'
+  - '[free18] 🇷🇺_俄罗斯 (2) | 2247ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b | 1244ms'
+  - '[freeSub] D🔴🇧🇬hos[🤖💬🔮🧩]_dokng.com_709b57a8 | 1145ms'
+  - '[freeSub] D🔴🇮🇸hos[🤖💬🔮🧩]_dokng.com_9012fd65 | 1625ms'
+  - '[freeSub] A🟢🇧🇷res_dokng.com_3cee7f45 | 2317ms'
+  - '[freeSub] U⚪🏳️ukn[🔮🎮✈️🐙]_dokng.com_416420d7 | 3433ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_bf81894b | 3224ms'
+  - '[freeSub] D🔴🇬🇧hos[🤖💬🔮🎵]_dokng.com_34f770f2 | 2862ms'
+  - '[freeSub] D🔴🇺🇸hos[📺]_dokng.com_8e0f16b9 | 3408ms'
+  - '[free18] 🇳🇱_荷兰 (10) | 3986ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_97d00c95 | 2229ms'
+  - '[free18] 🇸🇨_塞舌尔 (15) | 1558ms'
 rules:
-  - MATCH,PROXY
+- MATCH,PROXY
