@@ -2,6 +2,10 @@ import urllib.request, yaml
 SOURCES = [
     "https://cdn.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.yaml",
     "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/cn.yaml",
+    "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/fast.yaml",
+    "https://cdn.jsdelivr.net/gh/zhuhaiuk/free-nodes@main/clash_config.yaml",
+    "https://735754647.github.io/Free-Nodes/clash.yaml",
+    "https://radarhub.top/clash.yaml",
 ]
 proxies, seen = [], set()
 for url in SOURCES:
