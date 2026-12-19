@@ -3,10 +3,6 @@ import urllib.request, urllib.parse, yaml, subprocess, time, os, json, concurren
 SOURCES = [
     "https://cdn.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.yaml",
     "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/cn.yaml",
-    "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/fast.yaml",
-    "https://cdn.jsdelivr.net/gh/zhuhaiuk/free-nodes@main/clash_config.yaml",
-    "https://735754647.github.io/Free-Nodes/clash.yaml",
-    "https://radarhub.top/clash.yaml",
 ]
 REGIONS = {
     "香港": ["香港", "HK", "🇭🇰", "Hong Kong"],
@@ -112,7 +108,7 @@ if os.path.exists("mihomo") and proxies:
         scored = []
         for d, p in lst:
             mbps = speed(p)
-            score = mbps * 1000 / (d + 50) if mbps else 0
+            score = (mbps * 1000 / (d + 50) if mbps else 0) * (0.3 if str(p.get("type", "")).lower() in ("ss", "shadowsocks") else 1)
             scored.append((score, mbps, d, p))
             print(r, p["name"], round(mbps, 1), "Mbps", d, "ms")
         scored.sort(key=lambda x: (-x[0], x[2]))
