@@ -1,18 +1,26 @@
-import urllib.request, urllib.parse, yaml, subprocess, time, os, json, concurrent.futures, gzip
+import urllib.request, yaml
+from collections import Counter
 
 SOURCES = [
     "https://cdn.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.yaml",
     "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/cn.yaml",
+    "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/fast.yaml",
+    "https://cdn.jsdelivr.net/gh/zhuhaiuk/free-nodes@main/clash.yaml",
+    "https://cdn.jsdelivr.net/gh/735789144/free-node@main/clash.yaml",
+    "https://cdn.jsdelivr.net/gh/radarhub/free-nodes@main/clash.yaml",
 ]
+# 排序顺序：香港、日本、台湾、新加坡、美国、德国、加拿大
 REGIONS = {
     "香港": ["香港", "HK", "🇭🇰", "Hong Kong"],
-    "美国": ["美国", "US", "🇺🇸", "United States", "America"],
-    "新加坡": ["新加坡", "SG", "🇸🇬", "Singapore"],
-    "德国": ["德国", "DE", "🇩🇪", "Germany", "Frankfurt"],
     "日本": ["日本", "JP", "🇯🇵", "Japan", "Tokyo", "Osaka"],
     "台湾": ["台湾", "TW", "🇹🇼", "Taiwan", "Taipei"],
+    "新加坡": ["新加坡", "SG", "🇸🇬", "Singapore"],
+    "美国": ["美国", "US", "🇺🇸", "United States", "America"],
+    "德国": ["德国", "DE", "🇩🇪", "Germany", "Frankfurt"],
     "加拿大": ["加拿大", "CA", "🇨🇦", "Canada"],
 }
+REGION_ORDER = {r: i for i, r in enumerate(REGIONS)}
+
 def region_of(name):
     for r, keys in REGIONS.items():
         if any(k in name for k in keys):
@@ -24,117 +32,55 @@ for url in SOURCES:
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         data = yaml.safe_load(urllib.request.urlopen(req, timeout=60).read())
+        count = 0
         for p in (data or {}).get("proxies") or []:
-            key = (p.get("server"), p.get("port"), p.get("type"))
-            if key not in seen and p.get("name") and region_of(p["name"]):
-                seen.add(key); proxies.append(p)
+            if not isinstance(p, dict) or not p.get("name") or not p.get("server") or not p.get("port") or not p.get("type"):
+                continue
+            region = region_of(str(p["name"]))
+            if not region:
+                continue
+            # 按节点完整内容去重（名称除外），不同凭据的节点全部保留
+            key = yaml.safe_dump({k: v for k, v in p.items() if k != "name"}, sort_keys=True, allow_unicode=True)
+            if key in seen:
+                continue
+            seen.add(key)
+            p = dict(p)
+            p["name"] = f"{region} | {p['name']}"
+            proxies.append((region, p))
+            count += 1
+        print("source:", url, count)
     except Exception as e:
         print("skip", url, e)
-print("fetched:", len(proxies))
 
+# 按区域顺序分组，地区内按协议、名称排序；不测速、不精选，全部保留
+proxies.sort(key=lambda x: (REGION_ORDER[x[0]], str(x[1].get("type", "")).lower(), x[1]["name"].lower()))
+counts = Counter(r for r, _ in proxies)
+for r in REGIONS:
+    print(r, counts.get(r, 0))
+print("nodes:", len(proxies))
+
+plist = []
 names_seen = {}
-for p in proxies:
+for _, p in proxies:
     n = p["name"]
     if n in names_seen:
         names_seen[n] += 1
         p["name"] = f"{n} #{names_seen[n]}"
     else:
         names_seen[n] = 1
+    plist.append(p)
 
-MIHOMO_URL = "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.13/mihomo-linux-amd64-v1.19.13.gz"
-try:
-    req = urllib.request.Request(MIHOMO_URL, headers={"User-Agent": "Mozilla/5.0"})
-    raw = urllib.request.urlopen(req, timeout=120).read()
-    open("mihomo", "wb").write(gzip.decompress(raw))
-    os.chmod("mihomo", 0o755)
-except Exception as e:
-    print("mihomo download failed", e)
-
-def write_config(path, plist):
-    names = [p["name"] for p in plist]
-    cfg = {
-        "mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "error",
-        "external-controller": "127.0.0.1:9090",
-        "proxies": plist,
-        "proxy-groups": [
-            {"name": "PROXY", "type": "select", "proxies": ["AUTO"] + names},
-            {"name": "AUTO", "type": "url-test", "url": "http://www.gstatic.com/generate_204", "interval": 300, "proxies": names},
-        ],
-        "rules": ["MATCH,PROXY"],
-    }
-    with open(path, "w", encoding="utf-8") as f:
-        yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
-
-tested = []
-if os.path.exists("mihomo") and proxies:
-    write_config("test.yaml", proxies)
-    proc = subprocess.Popen(["./mihomo", "-f", "test.yaml"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    time.sleep(5)
-    def delay(p):
-        try:
-            q = urllib.parse.quote(p["name"], safe="")
-            u = f"http://127.0.0.1:9090/proxies/{q}/delay?timeout=5000&url=http://www.gstatic.com/generate_204"
-            r = json.load(urllib.request.urlopen(u, timeout=10))
-            return (r.get("delay", 99999), p)
-        except Exception:
-            return (99999, p)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=50) as ex:
-        results = list(ex.map(delay, proxies))
-    alive = [r for r in results if r[0] < 99999]
-    print("alive:", len(alive))
-    by_region = {r: [] for r in REGIONS}
-    for d, p in alive:
-        by_region[region_of(p["name"])].append((d, p))
-    for r in by_region:
-        by_region[r].sort(key=lambda x: x[0])
-        by_region[r] = by_region[r][:15]
-    def speed(p):
-        body = json.dumps({"name": p["name"]}).encode()
-        req = urllib.request.Request("http://127.0.0.1:9090/proxies/PROXY", data=body, method="PUT", headers={"Content-Type": "application/json"})
-        urllib.request.urlopen(req, timeout=5)
-        opener = urllib.request.build_opener(urllib.request.ProxyHandler({"http": "http://127.0.0.1:7890", "https": "http://127.0.0.1:7890"}))
-        for u in ["https://cachefly.cachefly.net/10mb.test", "http://cachefly.cachefly.net/10mb.test", "https://speed.cloudflare.com/__down?bytes=3000000"]:
-            try:
-                t0 = time.time()
-                resp = opener.open(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=20)
-                data = resp.read(3000000)
-                dt = time.time() - t0
-                if len(data) > 100000:
-                    return len(data) * 8 / dt / 1e6
-            except Exception:
-                continue
-        return 0
-    for r, lst in by_region.items():
-        scored = []
-        for d, p in lst:
-            mbps = speed(p)
-            score = (mbps * 1000 / (d + 50) if mbps else 0) * (0.3 if str(p.get("type", "")).lower() in ("ss", "shadowsocks") else 1)
-            scored.append((score, mbps, d, p))
-            print(r, p["name"], round(mbps, 1), "Mbps", d, "ms")
-        scored.sort(key=lambda x: (-x[0], x[2]))
-        picked = scored[:5]
-        if all(s[1] == 0 for s in picked):
-            picked = sorted(scored, key=lambda x: x[2])[:5]
-        for score, mbps, d, p in picked:
-            p = dict(p)
-            p["name"] = f"{r} | {p['name']} | {mbps:.0f}Mbps {d}ms" if mbps else f"{r} | {p['name']} | {d}ms"
-            tested.append(p)
-        print(r, "picked:", len(picked))
-    proc.terminate()
-
-if not tested:
-    tested = proxies[:35]
-
-names = [p["name"] for p in tested]
-config = {
-    "mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "info",
-    "proxies": tested,
+names = [p["name"] for p in plist]
+cfg = {
+    "mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "error",
+    "external-controller": "127.0.0.1:9090",
+    "proxies": plist,
     "proxy-groups": [
         {"name": "PROXY", "type": "select", "proxies": ["AUTO"] + names},
-        {"name": "AUTO", "type": "url-test", "url": "http://www.gstatic.com/generate_204", "interval": 300, "proxies": names},
+        {"name": "AUTO", "type": "url-test", "url": "http://www.gstatic.com/generate_204", "interval": 300, "tolerance": 50, "proxies": names},
     ],
     "rules": ["MATCH,PROXY"],
 }
 with open("clash.yaml", "w", encoding="utf-8") as f:
-    yaml.safe_dump(config, f, allow_unicode=True, sort_keys=False)
-print("nodes:", len(tested))
+    yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
+print("written clash.yaml nodes:", len(plist))
