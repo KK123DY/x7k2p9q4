@@ -68,7 +68,8 @@ for _, p in proxies:
         p["name"] = f"{n} #{names_seen[n]}"
     else:
         names_seen[n] = 1
-    plist.append(p)
+    # name 放到每个节点的第一项，便于阅读和核对
+    plist.append({"name": p["name"], **{k: v for k, v in p.items() if k != "name"}})
 
 names = [p["name"] for p in plist]
 cfg = {
@@ -81,6 +82,48 @@ cfg = {
     ],
     "rules": ["MATCH,PROXY"],
 }
+
+# 用 PyYAML 生成整个文件；列表项也缩进，避免 proxies 字段看起来顶格
+class IndentedDumper(yaml.SafeDumper):
+    def increase_indent(self, flow=False, indentless=False):
+        return super().increase_indent(flow, False)
+
+text = yaml.dump(
+    cfg,
+    Dumper=IndentedDumper,
+    allow_unicode=True,
+    sort_keys=False,
+    default_flow_style=False,
+    indent=2,
+    width=1000000,
+)
+
+# 写文件前先回读校验，校验失败直接报错退出，不提交坏文件
+loaded = yaml.safe_load(text)
+if not isinstance(loaded, dict):
+    raise SystemExit("clash.yaml validation failed: top level is not a mapping")
+loaded_proxies = loaded.get("proxies")
+if not isinstance(loaded_proxies, list) or len(loaded_proxies) != len(plist):
+    raise SystemExit("clash.yaml validation failed: proxies count mismatch")
+for p in loaded_proxies:
+    if not isinstance(p, dict) or not all(p.get(k) for k in ("name", "type", "server", "port")):
+        raise SystemExit(f"clash.yaml validation failed: invalid proxy {p!r}")
+if [p["name"] for p in loaded_proxies] != names or len(set(names)) != len(names):
+    raise SystemExit("clash.yaml validation failed: proxy names mismatch or duplicated")
+groups = {g.get("name"): g for g in loaded.get("proxy-groups") or [] if isinstance(g, dict)}
+if groups.get("PROXY", {}).get("proxies") != ["AUTO"] + names:
+    raise SystemExit("clash.yaml validation failed: PROXY group mismatch")
+if groups.get("AUTO", {}).get("proxies") != names:
+    raise SystemExit("clash.yaml validation failed: AUTO group mismatch")
+if loaded.get("rules") != ["MATCH,PROXY"]:
+    raise SystemExit("clash.yaml validation failed: rules mismatch")
+
 with open("clash.yaml", "w", encoding="utf-8") as f:
-    yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
-print("written clash.yaml nodes:", len(plist))
+    f.write(text)
+
+# 写完后再从文件回读一遍确认
+with open("clash.yaml", encoding="utf-8") as f:
+    checked = yaml.safe_load(f)
+if len(checked.get("proxies") or []) != len(plist):
+    raise SystemExit("clash.yaml validation failed: written file count mismatch")
+print("validated clash.yaml nodes:", len(plist))
