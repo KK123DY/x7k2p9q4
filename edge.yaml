@@ -1,0 +1,59 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+  - name: edge
+    type: vless
+    server: edge-hub-84t6p.pages.dev
+    port: 443
+    uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
+    network: ws
+    tls: true
+    udp: false
+    servername: edge-hub-84t6p.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: edge-hub-84t6p.pages.dev
+  - name: edge1
+    type: vless
+    server: 104.16.1.1
+    port: 443
+    uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
+    network: ws
+    tls: true
+    udp: false
+    servername: edge-hub-84t6p.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: edge-hub-84t6p.pages.dev
+  - name: edge2
+    type: vless
+    server: 162.159.38.1
+    port: 443
+    uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
+    network: ws
+    tls: true
+    udp: false
+    servername: edge-hub-84t6p.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: edge-hub-84t6p.pages.dev
+proxy-groups:
+  - name: EDGE
+    type: select
+    proxies:
+      - edge
+      - edge1
+      - edge2
+      - DIRECT
+rules:
+  - GEOIP,CN,DIRECT
+  - MATCH,EDGE
