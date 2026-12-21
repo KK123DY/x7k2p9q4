@@ -1,0 +1,549 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+- name: railgun-APAC 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.l1.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-APAC 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.l2.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-APAC 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.l3.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-US 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.u6.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-US 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.u7.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-US 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.u8.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-TW 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.t6.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-TW 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.t7.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-TW 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.t8.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-JP 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.j6.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-JP 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.j7.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-JP 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.j8.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-SG 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.s6.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-SG 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.s7.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-SG 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.s8.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-Download 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.f6.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-Download 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.f7.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-Download 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.f8.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-US Fixed 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.h1.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-US Fixed 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.h2.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-US Fixed 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.h3.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-TW Fixed 1 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.k1.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-TW Fixed 2 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.k2.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: railgun-TW Fixed 3 TLS
+  type: anytls
+  server: 4aeaab14-11f4-4d45-8601-e78717866fb2.k3.railgun.dnsbot.net
+  port: 443
+  password: ad63b864561f2cb6
+  sni: 90796.default.cloudflare.systems
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  udp: true
+  ip-version: dual
+  client-fingerprint: chrome
+- name: enzonic-Europe 1 · Reality
+  type: vless
+  server: eu1.px.enzonic.com
+  port: 21400
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: tcp
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: h-GjgBS3iMXu4EIXedXB2k3IW3xaLcciEKjq3Wg5_kQ
+    short-id: 9d1a9ad0863f50b6
+- name: enzonic-Europe 1 · Hysteria2
+  type: hysteria2
+  server: eu1.px.enzonic.com
+  port: 21401
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  up: 45 Mbps
+  down: 45 Mbps
+  obfs: salamander
+  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
+  sni: eu1.px.enzonic.com
+  alpn:
+  - h3
+- name: enzonic-Europe 1 · Trojan
+  type: trojan
+  server: eu1.px.enzonic.com
+  port: 21402
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  udp: true
+  sni: eu1.px.enzonic.com
+  alpn:
+  - h2
+  - http/1.1
+- name: enzonic-Europe 1 · WebSocket
+  type: vless
+  server: eu1.px.enzonic.com
+  port: 21404
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: ws
+  udp: true
+  tls: true
+  servername: eu1.px.enzonic.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: eu1.px.enzonic.com
+- name: enzonic-North America 1 · Reality
+  type: vless
+  server: na1.px.enzonic.com
+  port: 21400
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: tcp
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bYnM9XbrRXFi6VTzVBHXywF-IxE68GmecriVGhh_VyY
+    short-id: aa1b230b99a5d079
+- name: enzonic-North America 1 · Hysteria2
+  type: hysteria2
+  server: na1.px.enzonic.com
+  port: 21401
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  up: 45 Mbps
+  down: 45 Mbps
+  obfs: salamander
+  obfs-password: QnAi7LsZPUmK5b3awMQTUp2r
+  sni: na1.px.enzonic.com
+  alpn:
+  - h3
+- name: enzonic-North America 1 · Trojan
+  type: trojan
+  server: na1.px.enzonic.com
+  port: 21402
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  udp: true
+  sni: na1.px.enzonic.com
+  alpn:
+  - h2
+  - http/1.1
+- name: enzonic-North America 1 · WebSocket
+  type: vless
+  server: na1.px.enzonic.com
+  port: 21404
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: ws
+  udp: true
+  tls: true
+  servername: na1.px.enzonic.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: na1.px.enzonic.com
+- name: edge-edge
+  type: vless
+  server: edge-hub-84t6p.pages.dev
+  port: 443
+  uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
+  network: ws
+  tls: true
+  udp: false
+  servername: edge-hub-84t6p.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edge-hub-84t6p.pages.dev
+- name: edge-edge1
+  type: vless
+  server: 104.16.1.1
+  port: 443
+  uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
+  network: ws
+  tls: true
+  udp: false
+  servername: edge-hub-84t6p.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edge-hub-84t6p.pages.dev
+- name: edge-edge2
+  type: vless
+  server: 162.159.38.1
+  port: 443
+  uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
+  network: ws
+  tls: true
+  udp: false
+  servername: edge-hub-84t6p.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edge-hub-84t6p.pages.dev
+proxy-groups:
+- name: AUTO
+  type: url-test
+  proxies:
+  - railgun-APAC 1 TLS
+  - railgun-APAC 2 TLS
+  - railgun-APAC 3 TLS
+  - railgun-US 1 TLS
+  - railgun-US 2 TLS
+  - railgun-US 3 TLS
+  - railgun-TW 1 TLS
+  - railgun-TW 2 TLS
+  - railgun-TW 3 TLS
+  - railgun-JP 1 TLS
+  - railgun-JP 2 TLS
+  - railgun-JP 3 TLS
+  - railgun-SG 1 TLS
+  - railgun-SG 2 TLS
+  - railgun-SG 3 TLS
+  - railgun-Download 1 TLS
+  - railgun-Download 2 TLS
+  - railgun-Download 3 TLS
+  - railgun-US Fixed 1 TLS
+  - railgun-US Fixed 2 TLS
+  - railgun-US Fixed 3 TLS
+  - railgun-TW Fixed 1 TLS
+  - railgun-TW Fixed 2 TLS
+  - railgun-TW Fixed 3 TLS
+  - enzonic-Europe 1 · Reality
+  - enzonic-Europe 1 · Hysteria2
+  - enzonic-Europe 1 · Trojan
+  - enzonic-Europe 1 · WebSocket
+  - enzonic-North America 1 · Reality
+  - enzonic-North America 1 · Hysteria2
+  - enzonic-North America 1 · Trojan
+  - enzonic-North America 1 · WebSocket
+  - edge-edge
+  - edge-edge1
+  - edge-edge2
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: SELECT
+  type: select
+  proxies:
+  - AUTO
+  - railgun-APAC 1 TLS
+  - railgun-APAC 2 TLS
+  - railgun-APAC 3 TLS
+  - railgun-US 1 TLS
+  - railgun-US 2 TLS
+  - railgun-US 3 TLS
+  - railgun-TW 1 TLS
+  - railgun-TW 2 TLS
+  - railgun-TW 3 TLS
+  - railgun-JP 1 TLS
+  - railgun-JP 2 TLS
+  - railgun-JP 3 TLS
+  - railgun-SG 1 TLS
+  - railgun-SG 2 TLS
+  - railgun-SG 3 TLS
+  - railgun-Download 1 TLS
+  - railgun-Download 2 TLS
+  - railgun-Download 3 TLS
+  - railgun-US Fixed 1 TLS
+  - railgun-US Fixed 2 TLS
+  - railgun-US Fixed 3 TLS
+  - railgun-TW Fixed 1 TLS
+  - railgun-TW Fixed 2 TLS
+  - railgun-TW Fixed 3 TLS
+  - enzonic-Europe 1 · Reality
+  - enzonic-Europe 1 · Hysteria2
+  - enzonic-Europe 1 · Trojan
+  - enzonic-Europe 1 · WebSocket
+  - enzonic-North America 1 · Reality
+  - enzonic-North America 1 · Hysteria2
+  - enzonic-North America 1 · Trojan
+  - enzonic-North America 1 · WebSocket
+  - edge-edge
+  - edge-edge1
+  - edge-edge2
+  - DIRECT
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,SELECT
