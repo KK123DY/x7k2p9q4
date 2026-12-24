@@ -17,18 +17,24 @@ proxies:
     port: 443
     tls: true
     skip-cert-verify: true
+  - name: 香港 | 🇭🇰 香港 02
+    type: hysteria2
+    server: 103.73.67.112
+    port: 8402
+    password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+    skip-cert-verify: true
   - name: 香港 | HK - zhuhai.uk
+    type: socks5
+    server: 47.242.19.215
+    port: 8899
+    username: admin
+    password: admin
+  - name: 香港 | HK - zhuhai.uk 02
     type: socks5
     server: 2.26.204.46
     port: 31003
     username: socks
     password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  - name: 香港 | HK - zhuhai.uk 02
-    type: ss
-    server: hkp6.network-cdn-gw-yd.net
-    port: 48017
-    cipher: chacha20-ietf-poly1305
-    password: 5023c381-cb12-4bfc-8080-84e48fc2a4bb
   - name: 香港 | 🇭🇰 香港 01
     type: ss
     server: 151.247.44.9
@@ -36,14 +42,6 @@ proxies:
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 香港 | 🇭🇰 香港 02
-    type: trojan
-    server: 152.175.12.244
-    port: 55619
-    password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-    udp: true
-    skip-cert-verify: true
-    sni: www.biliimg.com
   - name: 日本 | [freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 2722ms
     port: 443
     server: fan.571589.xyz
@@ -51,9 +49,17 @@ proxies:
     type: http
   - name: 日本 | JP - zhuhai.uk
     type: http
-    server: 14.137.237.91
+    server: fan.587475.xyz
     port: 443
     tls: true
+    skip-cert-verify: true
+  - name: 日本 | JP - zhuhai.uk 02
+    type: http
+    server: fan.571589.xyz
+    port: 443
+    username: bnVsbDpudWxs
+    tls: true
+    sni: fan.571589.xyz
     skip-cert-verify: true
   - name: 日本 | [roosterkid] 🇯🇵[openproxylist.com] ss-JP (23) | 2330ms
     type: ss
@@ -63,153 +69,167 @@ proxies:
     password: '123456'
   - name: 日本 | 🇯🇵 日本 01
     type: ss
-    server: 8.211.130.59
+    server: 8.216.9.42
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 02
     type: ss
-    server: 8.216.9.217
+    server: 8.216.17.52
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 03
     type: ss
-    server: 8.209.249.190
+    server: 47.74.17.125
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 04
     type: ss
-    server: 47.74.18.249
+    server: 8.209.249.190
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 05
     type: ss
-    server: 8.216.9.154
+    server: 8.216.18.189
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 06
     type: ss
-    server: 47.74.17.125
-    port: 5555
+    server: 8.216.7.10
+    port: 6666
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 07
-    type: ss
-    server: 8.216.18.170
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    udp: true
-  - name: 日本 | 🇯🇵 日本 08
-    type: ss
-    server: 8.216.14.14
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    udp: true
-  - name: 日本 | 🇯🇵 日本 09
     type: ss
     server: 8.216.6.223
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
+  - name: 日本 | 🇯🇵 日本 09
+    type: ss
+    server: 8.216.6.19
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
   - name: 日本 | 🇯🇵 日本 10
     type: ss
-    server: 8.216.17.52
+    server: 8.216.14.94
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 11
     type: ss
-    server: 8.209.221.90
+    server: 47.74.18.249
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 12
     type: ss
-    server: 8.216.18.189
+    server: 8.216.18.167
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 13
     type: ss
-    server: 8.216.9.42
+    server: 8.209.221.90
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 14
     type: ss
-    server: 8.216.7.10
-    port: 6666
-    cipher: aes-256-gcm
-    password: '123456'
-    udp: true
-  - name: 日本 | 🇯🇵 日本 15
-    type: ss
-    server: 8.216.15.30
+    server: 8.211.130.59
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
-  - name: 日本 | 🇯🇵 日本 16
+  - name: 日本 | 🇯🇵 日本 15
     type: ss
     server: 8.209.245.25
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
+  - name: 日本 | 🇯🇵 日本 16
+    type: ss
+    server: 8.216.9.217
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
   - name: 日本 | 🇯🇵 日本 17
     type: ss
-    server: 8.216.16.102
+    server: 8.216.15.30
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
   - name: 日本 | 🇯🇵 日本 18
     type: ss
-    server: 8.216.18.167
+    server: 8.216.9.154
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     udp: true
-  - name: 日本 | JP - zhuhai.uk 02
-    type: vless
-    server: 139.162.91.235
+  - name: 日本 | 🇯🇵 日本 19
+    type: ss
+    server: 8.211.174.60
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: 日本 | 🇯🇵 日本 20
+    type: ss
+    server: 8.216.16.102
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: 日本 | 🇯🇵 日本 08
+    type: trojan
+    server: logical-kodiak.otter826.click
     port: 443
-    uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-    reality-opts:
-      public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-      short-id: 04bc2d25
+    password: UX82473651
+    udp: true
+    skip-cert-verify: true
+    sni: logical-kodiak.otter826.click
+  - name: 日本 | 🇯🇵 日本 21
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
+    udp: true
+    skip-cert-verify: true
+    sni: www.biliimg.com
   - name: 台湾 | TW - zhuhai.uk
     type: anytls
-    server: a54ge.df6h451rh.xin
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
     udp: true
-    sni: docs.microsoft.com
+    sni: px.ads.linkedin.com
+    skip-cert-verify: true
+  - name: 台湾 | TW - zhuhai.uk 03
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
     skip-cert-verify: true
   - name: 台湾 | [freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 1024ms
     password: exaxgqkKkd0TAMrCxeonWg==
@@ -225,14 +245,6 @@ proxies:
     tls: true
     type: http
     username: 06H4KQSBI29CHR78HMFHTGG791LIIHDT5NEJTF6OJ047GSKR5025K3CJB0
-  - name: 台湾 | 🇹🇼 台湾 01
-    type: trojan
-    server: zhilegelian444.bpca2026.top
-    port: 443
-    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-    udp: true
-    skip-cert-verify: true
-    sni: zhilegelian444.bpca2026.top
   - name: 新加坡 | [freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_a87f03d8 | 2567ms
     password: x
     port: 7167
@@ -240,49 +252,39 @@ proxies:
     tls: true
     type: http
     username: 06H2VJ5R9054RIN1GB81QNMUJBQGLHNVM8TN7VJJQJ72H8EAEAF2536634
-  - name: 新加坡 | SG - zhuhai.uk
+  - name: 新加坡 | SG - zhuhai.uk 02
     type: http
-    server: 154.26.138.246
+    server: 154.26.139.24
     port: 443
     tls: true
     skip-cert-verify: true
-  - name: 新加坡 | SG - zhuhai.uk 02
-    type: ss
-    server: sgp01.network-cdn-gw-yd.net
-    port: 45106
-    cipher: chacha20-ietf-poly1305
-    password: 5023c381-cb12-4bfc-8080-84e48fc2a4bb
+  - name: 新加坡 | SG - zhuhai.uk
+    type: socks5
+    server: 66.80.2.252
+    port: 62000
+    username: usereb7d
+    password: c0a34a
   - name: 新加坡 | 🇸🇬 新加坡 01
-    type: ss
-    server: 149.88.107.74
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 新加坡 | 🇸🇬 新加坡 02
     type: ss
     server: 149.88.107.47
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 新加坡 | 🇸🇬 新加坡 03
+  - name: 新加坡 | 🇸🇬 新加坡 02
     type: ss
     server: 158.173.142.9
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 新加坡 | 🇸🇬 新加坡 04
-    type: vmess
-    server: 158.173.142.208
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+  - name: 新加坡 | 🇸🇬 新加坡 03
+    type: ss
+    server: 149.88.106.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    tls: true
-    servername: xmfhlpy.com
   - name: 美国 | [freeSub] A🟢🇺🇸res[🐙]_dokng.com_0e9eade7 | 1809ms
     password: 8ad5eunh3y35
     port: 44445
@@ -292,12 +294,6 @@ proxies:
   - name: 美国 | [freeSub] C🟠🇺🇸hos[🎞️🐙]_dokng.com_2ac030ca | 2155ms
     port: 2011
     server: 207.246.121.28
-    type: http
-  - name: 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮📺]_dokng.com_fa7e457f | ⚡1044.8Mbps
-    port: 443
-    server: 68.235.56.59
-    skip-cert-verify: true
-    tls: true
     type: http
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f | 741ms
     password: gs4BXwT6SW
@@ -316,6 +312,16 @@ proxies:
     udp: true
     username: ''
     x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7cf8e909 | ⚡1315.5Mbps
+    port: 443
+    server: 23.133.176.14
+    skip-cert-verify: true
+    sni: 23.133.176.14
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7d00483b | 3483ms
     port: 443
     server: 137.175.22.89
@@ -323,7 +329,7 @@ proxies:
     sni: 137.175.22.89
     tls: true
     type: http
-  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | ⚡2165.7Mbps
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | ⚡1179.2Mbps
     password: ''
     port: 443
     server: 172.64.68.89
@@ -348,6 +354,15 @@ proxies:
     tls: true
     type: http
     username: null
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | ⚡919.4Mbps
+    port: 9002
+    server: 138.199.35.217
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms
     password: null
     port: 9002
@@ -357,6 +372,12 @@ proxies:
     tls: true
     type: http
     username: null
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_59bac774 | ⚡929.3Mbps
+    port: 9002
+    server: 138.199.35.209
+    skip-cert-verify: true
+    tls: true
+    type: http
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms
     password: null
     port: 9002
@@ -365,6 +386,27 @@ proxies:
     tls: true
     type: http
     username: null
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d8180cd | ⚡896.7Mbps
+    password: null
+    port: 9002
+    server: 138.199.35.214
+    skip-cert-verify: true
+    sni: 138.199.35.214
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: null
+    x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_652faead | ⚡902.4Mbps
+    port: 9002
+    server: 138.199.35.206
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms
     password: ''
     port: 9002
@@ -374,6 +416,15 @@ proxies:
     type: http
     udp: true
     username: ''
+    x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82 | ⚡923.2Mbps
+    port: 9002
+    server: 138.199.35.205
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
     x-toolall-mihomo: true
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms
     password: ''
@@ -385,6 +436,33 @@ proxies:
     udp: true
     username: ''
     x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a773897f | ⚡901.8Mbps
+    password: null
+    port: 9002
+    server: 138.199.35.219
+    skip-cert-verify: true
+    sni: 138.199.35.219
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: null
+    x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b4996704 | ⚡888.9Mbps
+    port: 9002
+    server: 138.199.35.197
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c5f6d8b6 | ⚡902.2Mbps
+    port: 9002
+    server: 138.199.35.196
+    skip-cert-verify: true
+    sni: 138.199.35.196
+    tls: true
+    type: http
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms
     password: null
     port: 9002
@@ -430,6 +508,17 @@ proxies:
     type: http
     udp: true
     x-toolall-mihomo: true
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_f4c769cd | ⚡885.9Mbps
+    password: None
+    port: 9002
+    server: 138.199.35.211
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: null
+    x-toolall-mihomo: true
   - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms
     password: null
     port: 9002
@@ -450,23 +539,46 @@ proxies:
     port: 9002
     tls: true
     skip-cert-verify: true
-  - name: 美国 | US - zhuhai.uk
+  - name: 美国 | [zhuhaiuk] US - zhuhai.uk 05 | ⚡1045.9Mbps
     type: http
-    server: 193.239.236.147
+    server: 198.44.138.43
     port: 9443
     tls: true
-    sni: 193.239.236.147
+    sni: 198.44.138.43
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk
+    type: http
+    server: 50.184.176.222
+    port: 8090
+    tls: true
     skip-cert-verify: true
   - name: 美国 | US - zhuhai.uk 02
     type: http
-    server: 138.199.35.219
+    server: 68.235.56.59
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk 03
+    type: http
+    server: 138.199.35.207
     port: 9002
     username: 'null'
     password: 'null'
     tls: true
-    sni: 138.199.35.219
     skip-cert-verify: true
-  - name: 美国 | US - zhuhai.uk 03
+  - name: 美国 | US - zhuhai.uk 04
+    type: http
+    server: 129.153.93.183
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk 05
+    type: http
+    server: 138.199.35.220
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk 06
     type: http
     server: 138.199.35.219
     port: 9002
@@ -474,10 +586,10 @@ proxies:
     password: None
     tls: true
     skip-cert-verify: true
-  - name: 美国 | US - zhuhai.uk 04
+  - name: 美国 | US - zhuhai.uk 07
     type: http
-    server: 38.28.193.188
-    port: 443
+    server: 138.199.35.195
+    port: 9002
     tls: true
     skip-cert-verify: true
   - name: 美国 | [freeSub] A+🟢🇺🇸mob_dokng.com_67802e55 | 1032ms
@@ -498,85 +610,103 @@ proxies:
     server: 216.132.114.27
     type: socks5
     username: JzufiJ62
-  - name: 美国 | [Eternity] 🇺🇸US-176.116.32.18-0158 | 132.892MB | ⚡1154.7Mbps
+  - name: 美国 | [Eternity] 🇺🇸US-158.173.4.209-0151 | 198.2MB | ⚡928.2Mbps
+    server: 158.173.4.209
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-176.116.32.18-0191 | 74.221MB | ⚡915.4Mbps
     server: 176.116.32.18
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-185.155.103.209-0215 | 124.864MB | ⚡1569.7Mbps
-    server: 185.155.103.209
+  - name: 美国 | [Eternity] 🇺🇸US-185.230.230.18-0175 | 99.015MB | ⚡982.1Mbps
+    server: 185.230.230.18
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-193.151.160.9-0173 | 126.088MB | ⚡1055.4Mbps
-    server: 193.151.160.9
+  - name: 美国 | [Eternity] 🇺🇸US-193.151.160.18-0201 | 182.569MB | ⚡924.3Mbps
+    server: 193.151.160.18
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-193.151.163.18-0175 | 137.469MB | ⚡1824.5Mbps
-    server: 193.151.163.18
+  - name: 美国 | [Eternity] 🇺🇸US-207.210.125.36-0159 | 99.44MB | ⚡1105.2Mbps
+    server: 207.210.125.36
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-40.27.216.18-5517 | 148.777MB | ⚡1160.7Mbps
-    server: 40.27.216.18
+  - name: 美国 | [Eternity] 🇺🇸US-40.27.216.9-0176 | 183.437MB | ⚡1017.3Mbps
+    server: 40.27.216.9
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-40.27.216.45-5525 | 118.534MB | ⚡1121.2Mbps
-    server: 40.27.216.45
+  - name: 美国 | [Eternity] 🇺🇸US-45.86.51.18-0181 | 135.378MB | ⚡940.7Mbps
+    server: 45.86.51.18
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-40.27.216.63-0199 | 137.387MB | ⚡1366.1Mbps
-    server: 40.27.216.63
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-40.27.216.72-5528 | 118.051MB | ⚡1277.3Mbps
-    server: 40.27.216.72
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-45.86.49.9-0147 | 153.513MB | ⚡1123.5Mbps
-    server: 45.86.49.9
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-62.169.132.209-0211 | 87.258MB | ⚡1145.1Mbps
-    server: 62.169.132.209
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-62.169.132.9-0265 | 111.35MB | ⚡1225.1Mbps
-    server: 62.169.132.9
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-68.67.199.108-0141 | 138.042MB | ⚡1371.8Mbps
+  - name: 美国 | [Eternity] 🇺🇸US-68.67.199.108-0166 | 248.922MB | ⚡1215.2Mbps
     server: 68.67.199.108
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.72-0225 | 180.999MB | ⚡1406.1Mbps
+  - name: 美国 | [Eternity] 🇺🇸US-68.67.199.225-0173 | 230.805MB | ⚡1273.8Mbps
+    server: 68.67.199.225
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.18-0147 | 219.637MB | ⚡969.4Mbps
+    server: 76.9.109.18
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.27-0153 | 201.302MB | ⚡1116.4Mbps
+    server: 76.9.109.27
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.36-0150 | 171.861MB | ⚡1034.2Mbps
+    server: 76.9.109.36
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.45-0152 | 193.075MB | ⚡1276.6Mbps
+    server: 76.9.109.45
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.63-0155 | 174.979MB | ⚡1162.6Mbps
+    server: 76.9.109.63
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.72-0148 | 168.362MB | ⚡1233.8Mbps
     server: 76.9.109.72
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.9-0250 | 217.369MB | ⚡1161.9Mbps
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.81-0146 | 222.808MB | ⚡1047.4Mbps
+    server: 76.9.109.81
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 | [Eternity] 🇺🇸US-76.9.109.9-0145 | 244.454MB | ⚡1087.4Mbps
     server: 76.9.109.9
     port: 19999
     type: ss
@@ -591,49 +721,28 @@ proxies:
     udp: true
   - name: 美国 | 🇺🇸 美国 02
     type: ss
-    server: 76.9.109.36
+    server: 185.122.130.27
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 美国 | 🇺🇸 美国 03
-    type: ss
-    server: 76.9.109.81
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 美国 | 🇺🇸 美国 04
+  - name: 美国 | 🇺🇸 美国 10
     type: ss
     server: 67.220.74.31
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 美国 | 🇺🇸 美国 05
+  - name: 美国 | 🇺🇸 美国 11
     type: ss
-    server: 169.197.140.227
+    server: 216.122.186.45
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 美国 | 🇺🇸 美国 06
+  - name: 美国 | 🇺🇸 美国 12
     type: ss
-    server: 185.122.130.27
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 美国 | 🇺🇸 美国 14
-    type: ss
-    server: 40.27.216.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 美国 | 🇺🇸 美国 16
-    type: ss
-    server: 158.173.4.9
+    server: 40.27.216.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -694,9 +803,9 @@ proxies:
     type: vless
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     x-toolall-mihomo: true
-  - name: 美国 | 🇺🇸 美国 20
+  - name: 美国 | 🇺🇸 美国 13
     type: vless
-    server: 68.67.199.241
+    server: 76.9.109.34
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -706,19 +815,6 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-    flow: xtls-rprx-vision
-  - name: 美国 | 🇺🇸 美国 23
-    type: vless
-    server: 170.62.194.104
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
-    tls: true
-    servername: anytype.io
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
     flow: xtls-rprx-vision
   - name: 美国 | [ermaozi] 🇺🇸 美国 | USA 30 | 826ms
     server: 172.245.106.236
@@ -738,72 +834,6 @@ proxies:
         Host:
           - down-cdn.dingtalk.com
     udp: true
-  - name: 美国 | [ermaozi] 🇺🇸 美国 | USA 4 | ⚡1083.1Mbps
-    alterId: 0
-    cipher: auto
-    port: 1270
-    server: 40.27.216.62
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - name: 美国 | [ermaozi] 🇺🇸 美国 | USA 6 | ⚡1182.4Mbps
-    alterId: 0
-    cipher: auto
-    port: 11371
-    server: 40.27.216.51
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - name: 美国 | [ermaozi] 🇺🇸 美国 | USA | ⚡1656.2Mbps
-    alterId: 0
-    cipher: auto
-    port: 1270
-    server: 76.9.109.80
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - name: 美国 | [ermaozi] 🇺🇸US_2|2.1MB/s | ⚡1551Mbps
-    alterId: 0
-    cipher: auto
-    port: 1270
-    server: 76.9.109.8
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - name: 美国 | [ermaozi] 🇺🇸US_4|3.7MB/s | ⚡1352Mbps
-    alterId: '0'
-    cipher: auto
-    network: tcp
-    port: 1270
-    server: 40.27.216.35
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-  - name: 美国 | [ermaozi] 🇺🇸US_7|3.3MB/s | ⚡1452.9Mbps
-    alterId: 0
-    cipher: auto
-    port: 11371
-    server: 173.232.182.114
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - name: 美国 | [freeSub] C🟠🇺🇸hos[🤖🎵🎮✈️]_dokng.com_d8223035 | 2244ms
     alterId: 0
     cipher: auto
@@ -836,36 +866,64 @@ proxies:
       headers:
         host: avgobeat.org
       path: /linkvws
-  - name: 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4f91bcdf | ⚡1308.2Mbps
+  - name: 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🧩📺]_dokng.com_ed80206b | ⚡888.1Mbps
     alterId: 0
     cipher: auto
-    port: 1270
-    server: 173.232.182.8
+    port: 11371
+    server: 40.27.216.51
     servername: xmfhlpy.com
     tls: true
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - name: 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🧩📺]_dokng.com_372232fb | ⚡1383.2Mbps
+  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_77cfa99c | ⚡1494.5Mbps
     alterId: 0
     cipher: auto
     port: 1270
-    server: 40.27.216.80
+    server: 185.215.132.8
     servername: xmfhlpy.com
     tls: true
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - name: 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1c98c17a | ⚡1229.6Mbps
+  - name: 美国 | 🇺🇸 美国 03
+    type: vmess
+    server: 185.122.130.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    port: 1270
-    server: 76.9.109.35
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
     udp: true
+    tls: true
+    servername: xmfhlpy.com
+  - name: 美国 | 🇺🇸 美国 04
+    type: vmess
+    server: 176.126.194.8
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    x-toolall-mihomo: true
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+  - name: 美国 | 🇺🇸 美国 05
+    type: vmess
+    server: 176.116.35.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+  - name: 美国 | 🇺🇸 美国 06
+    type: vmess
+    server: 40.27.216.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
   - name: 美国 | 🇺🇸 美国 07
     type: vmess
     server: 185.122.130.24
@@ -878,8 +936,8 @@ proxies:
     servername: xmfhlpy.com
   - name: 美国 | 🇺🇸 美国 08
     type: vmess
-    server: 76.9.109.42
-    port: 11371
+    server: 193.151.160.17
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -888,7 +946,7 @@ proxies:
     servername: xmfhlpy.com
   - name: 美国 | 🇺🇸 美国 09
     type: vmess
-    server: 76.9.109.80
+    server: 76.9.109.35
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -896,57 +954,7 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 10
-    type: vmess
-    server: 173.232.182.89
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 11
-    type: vmess
-    server: 173.232.182.114
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 12
-    type: vmess
-    server: 176.126.194.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 13
-    type: vmess
-    server: 185.122.130.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 15
-    type: vmess
-    server: 188.221.171.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 17
+  - name: 美国 | 🇺🇸 美国 14
     type: vmess
     server: 76.9.109.8
     port: 1270
@@ -956,27 +964,7 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 18
-    type: vmess
-    server: 68.67.199.206
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 19
-    type: vmess
-    server: 82.110.49.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 21
+  - name: 美国 | 🇺🇸 美国 15
     type: vmess
     server: 40.27.216.62
     port: 1270
@@ -986,10 +974,20 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: 美国 | 🇺🇸 美国 22
+  - name: 美国 | 🇺🇸 美国 16
     type: vmess
-    server: 172.111.38.11
+    server: 40.27.216.80
     port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+  - name: 美国 | 🇺🇸 美国 17
+    type: vmess
+    server: 76.9.109.42
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -1019,6 +1017,12 @@ proxies:
     type: http
     udp: true
     x-toolall-mihomo: true
+  - name: 德国 | DE - zhuhai.uk
+    type: http
+    server: 158.173.154.4
+    port: 9002
+    tls: true
+    skip-cert-verify: true
   - name: 德国 | 🇩🇪 德国 01
     type: ss
     server: 64.204.147.180
@@ -1028,60 +1032,54 @@ proxies:
     udp: true
   - name: 德国 | 🇩🇪 德国 02
     type: ss
-    server: 64.204.147.81
+    server: 151.242.31.81
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: 德国 | 🇩🇪 德国 03
     type: ss
-    server: 151.242.31.108
+    server: 64.204.147.135
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: 德国 | 🇩🇪 德国 04
     type: ss
-    server: 151.242.31.180
+    server: 151.242.31.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: 德国 | 🇩🇪 德国 05
     type: ss
-    server: 64.204.147.135
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 德国 | 🇩🇪 德国 10
-    type: ss
-    server: 151.242.31.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 德国 | 🇩🇪 德国 11
-    type: ss
-    server: 82.153.62.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 德国 | 🇩🇪 德国 13
-    type: ss
     server: 82.153.62.54
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 德国 | 🇩🇪 德国 14
+  - name: 德国 | 🇩🇪 德国 06
     type: ss
-    server: 151.242.31.81
+    server: 151.242.31.108
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+  - name: 德国 | 🇩🇪 德国 08
+    type: ss
+    server: 64.204.147.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 德国 | DE - zhuhai.uk 02
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    tls: true
+    sni: hk.catxstar.com
+    skip-cert-verify: true
   - name: 德国 | [freeSub] A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970 | 3959ms
     client-fingerprint: firefox
     grpc-opts:
@@ -1118,17 +1116,6 @@ proxies:
     tls: true
     servername: kuruish.org
     skip-cert-verify: true
-  - name: 德国 | DE - zhuhai.uk
-    type: vless
-    server: c3c488t.de27.hopnode.icu
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    tls: true
-    servername: c3c488t.de27.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-      short-id: 755b0495328ac861
   - name: 德国 | DE - zhuhai.uk 01
     type: vless
     server: 170.62.194.103
@@ -1143,42 +1130,9 @@ proxies:
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
-  - name: 德国 | DE - zhuhai.uk 02
-    type: vless
-    server: 170.62.194.101
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    flow: xtls-rprx-vision
-    tls: true
-    servername: anytype.io
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: 德国 | 🇩🇪 德国 06
-    type: vmess
-    server: 151.242.31.53
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
   - name: 德国 | 🇩🇪 德国 07
     type: vmess
-    server: 64.204.147.249
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 德国 | 🇩🇪 德国 08
-    type: vmess
-    server: 151.242.31.179
+    server: 151.242.31.53
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -1196,7 +1150,17 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: 德国 | 🇩🇪 德国 12
+  - name: 德国 | 🇩🇪 德国 10
+    type: vmess
+    server: 151.242.31.179
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+  - name: 德国 | 🇩🇪 德国 11
     type: vmess
     server: 64.204.147.197
     port: 1270
@@ -1206,9 +1170,19 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: 德国 | 🇩🇪 德国 15
+  - name: 德国 | 🇩🇪 德国 12
     type: vmess
-    server: 64.204.147.42
+    server: 64.204.147.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+  - name: 德国 | 🇩🇪 德国 13
+    type: vmess
+    server: 151.242.31.141
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -1216,99 +1190,87 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #3 | ⚡1673.9Mbps'
+  - name: 加拿大 | CA - zhuhai.uk
+    type: http
+    server: 198.44.157.27
+    port: 9443
+    tls: true
+    skip-cert-verify: true
+  - name: '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #2 | ⚡954.1Mbps'
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 178.93.212.117
+    server: 178.93.212.198
     type: ss
-  - name: '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #4 | ⚡1368.1Mbps'
+  - name: '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #3 | ⚡982.2Mbps'
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 178.93.212.72
+    server: 178.93.212.153
     type: ss
-  - name: 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡1155.8Mbps
+  - name: 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡939.4Mbps
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 178.93.212.36
     type: ss
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.135-0162 | 180.434MB | ⚡1067.8Mbps
+  - name: 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1626... | ⚡1187.1Mbps
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.18
+    type: ss
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.135-0225 | 142.372MB | ⚡1045.5Mbps
     server: 178.93.212.135
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.144-0188 | 192.114MB | ⚡1277.9Mbps
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.144-0165 | 92.451MB | ⚡950.7Mbps
     server: 178.93.212.144
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.162-0172 | 187.144MB | ⚡1073.5Mbps
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.162-5563 | 75.381MB | ⚡1117.7Mbps
     server: 178.93.212.162
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.189-0181 | 168.239MB | ⚡1164.6Mbps
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.180-0242 | 127.476MB | ⚡970Mbps
+    server: 178.93.212.180
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.189-0199 | 127.476MB | ⚡1006.4Mbps
     server: 178.93.212.189
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.216-0152 | 176.581MB | ⚡1083.2Mbps
-    server: 178.93.212.216
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.225-0177 | 158.56MB | ⚡1398.1Mbps
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.225-0258 | 145.23MB | ⚡939.7Mbps
     server: 178.93.212.225
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.234-0168 | 152.301MB | ⚡1039.4Mbps
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.234-0174 | 153.107MB | ⚡1129.7Mbps
     server: 178.93.212.234
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.45-0191 | 193.884MB | ⚡1240.2Mbps
+  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.45-0184 | 114.433MB | ⚡926.1Mbps
     server: 178.93.212.45
     port: 19999
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.81-0174 | 122.745MB | ⚡1239.8Mbps
-    server: 178.93.212.81
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.90-0183 | 126.917MB | ⚡1516.2Mbps
-    server: 178.93.212.90
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | [Eternity] 🇨🇦CA-178.93.212.99-0176 | 106.878MB | ⚡1265.1Mbps
-    server: 178.93.212.99
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 加拿大 | CA - zhuhai.uk
-    type: ss
-    server: ca.network-cdn-gw-yd.net
-    port: 20007
-    cipher: chacha20-ietf-poly1305
-    password: 5023c381-cb12-4bfc-8080-84e48fc2a4bb
   - name: 加拿大 | 🇨🇦 加拿大 01
     type: ss
-    server: 178.93.212.117
+    server: 178.93.212.27
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1322,113 +1284,64 @@ proxies:
     udp: true
   - name: 加拿大 | 🇨🇦 加拿大 03
     type: ss
-    server: 178.93.212.72
+    server: 178.93.212.117
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: 加拿大 | 🇨🇦 加拿大 04
     type: ss
-    server: 178.93.212.63
+    server: 178.93.212.72
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 加拿大 | 🇨🇦 加拿大 05
-    type: ss
-    server: 178.93.212.198
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 加拿大 | 🇨🇦 加拿大 06
-    type: ss
-    server: 51.79.85.185
-    port: 8118
-    cipher: aes-256-gcm
-    password: cdBIDV42DCwnfIN
-    udp: true
-  - name: 加拿大 | 🇨🇦 加拿大 08
-    type: ss
-    server: 178.93.212.144
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 加拿大 | 🇨🇦 加拿大 11
+  - name: 加拿大 | 🇨🇦 加拿大 07
     type: ss
     server: 178.93.212.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 加拿大 | 🇨🇦 加拿大 12
+  - name: 加拿大 | 🇨🇦 加拿大 08
     type: ss
-    server: 178.93.212.27
+    server: 51.222.12.127
+    port: 445
+    cipher: aes-256-gcm
+    password: zDNVedRFPQexG9v
+    udp: true
+  - name: 加拿大 | 🇨🇦 加拿大 09
+    type: ss
+    server: 178.93.212.198
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: 加拿大 | [freeSub] C🟠🇨🇦hos[🤖💬🎵🎮]_dokng.com_d6373ece | ⚡1185.9Mbps
-    client-fingerprint: random
-    flow: xtls-rprx-vision
-    network: tcp
-    port: 52014
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    server: 178.93.212.169
-    servername: cloudflare.com
-    tls: true
+  - name: 加拿大 | 🇨🇦 加拿大 10
+    type: ss
+    server: 178.93.212.153
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 加拿大 | 🇨🇦 加拿大 05
     type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    x-toolall-mihomo: true
-  - name: 加拿大 | 🇨🇦 加拿大 07
-    type: vless
-    server: 178.93.212.214
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: 15.156.106.238
+    port: 443
+    uuid: ae83a528-5150-4079-9b9e-18535d734563
     udp: true
     tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    flow: xtls-rprx-vision
-  - name: 加拿大 | [roosterkid] 🇨🇦[openproxylist.com] vmess-CA | ⚡1598.4Mbps
+    servername: aws84-ebde.ir-learn.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /Cpanel/Api/Logs/key=46laxft0q05f4jinicodi4dyu2fozjjxs3wict4rlbrw8e7z0nhihz9r9vi6a75s
+      headers: {}
+  - name: 加拿大 | 🇨🇦 加拿大 06
     type: vmess
     server: 178.93.212.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-    servername: xmfhlpy.com
-  - name: 加拿大 | 🇨🇦 加拿大 09
-    type: vmess
-    server: 178.93.212.143
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 加拿大 | 🇨🇦 加拿大 10
-    type: vmess
-    server: 178.93.212.96
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: 加拿大 | 🇨🇦 加拿大 13
-    type: vmess
-    server: 178.93.212.206
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -1443,12 +1356,13 @@ proxy-groups:
       - AUTO
       - 香港 | [freeSub] D🔴🇭🇰hos[🔮🧩📺🎵]_dokng.com_8653efaf | 1629ms
       - 香港 | [zhuhaiuk] HK - zhuhai.uk | 2716ms
+      - 香港 | 🇭🇰 香港 02
       - 香港 | HK - zhuhai.uk
       - 香港 | HK - zhuhai.uk 02
       - 香港 | 🇭🇰 香港 01
-      - 香港 | 🇭🇰 香港 02
       - 日本 | [freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 2722ms
       - 日本 | JP - zhuhai.uk
+      - 日本 | JP - zhuhai.uk 02
       - 日本 | [roosterkid] 🇯🇵[openproxylist.com] ss-JP (23) | 2330ms
       - 日本 | 🇯🇵 日本 01
       - 日本 | 🇯🇵 日本 02
@@ -1457,7 +1371,6 @@ proxy-groups:
       - 日本 | 🇯🇵 日本 05
       - 日本 | 🇯🇵 日本 06
       - 日本 | 🇯🇵 日本 07
-      - 日本 | 🇯🇵 日本 08
       - 日本 | 🇯🇵 日本 09
       - 日本 | 🇯🇵 日本 10
       - 日本 | 🇯🇵 日本 11
@@ -1468,153 +1381,149 @@ proxy-groups:
       - 日本 | 🇯🇵 日本 16
       - 日本 | 🇯🇵 日本 17
       - 日本 | 🇯🇵 日本 18
-      - 日本 | JP - zhuhai.uk 02
+      - 日本 | 🇯🇵 日本 19
+      - 日本 | 🇯🇵 日本 20
+      - 日本 | 🇯🇵 日本 08
+      - 日本 | 🇯🇵 日本 21
       - 台湾 | TW - zhuhai.uk
+      - 台湾 | TW - zhuhai.uk 03
       - 台湾 | [freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 1024ms
       - 台湾 | [freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 1250ms
-      - 台湾 | 🇹🇼 台湾 01
       - 新加坡 | [freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_a87f03d8 | 2567ms
-      - 新加坡 | SG - zhuhai.uk
       - 新加坡 | SG - zhuhai.uk 02
+      - 新加坡 | SG - zhuhai.uk
       - 新加坡 | 🇸🇬 新加坡 01
       - 新加坡 | 🇸🇬 新加坡 02
       - 新加坡 | 🇸🇬 新加坡 03
-      - 新加坡 | 🇸🇬 新加坡 04
       - 美国 | [freeSub] A🟢🇺🇸res[🐙]_dokng.com_0e9eade7 | 1809ms
       - 美国 | [freeSub] C🟠🇺🇸hos[🎞️🐙]_dokng.com_2ac030ca | 2155ms
-      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮📺]_dokng.com_fa7e457f | ⚡1044.8Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f | 741ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7cf8e909 | ⚡1315.5Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7d00483b | 3483ms
-      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | ⚡2165.7Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | ⚡1179.2Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d629b5bf | 1044ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486 | 960ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | ⚡919.4Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_59bac774 | ⚡929.3Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d8180cd | ⚡896.7Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_652faead | ⚡902.4Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82 | ⚡923.2Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a773897f | ⚡901.8Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b4996704 | ⚡888.9Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c5f6d8b6 | ⚡902.2Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_f4c769cd | ⚡885.9Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms
       - 美国 | [freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_61998187 | 1055ms
       - 美国 | [zhuhaiuk] US - zhuhai.uk 02 | 2064ms
+      - 美国 | [zhuhaiuk] US - zhuhai.uk 05 | ⚡1045.9Mbps
       - 美国 | US - zhuhai.uk
       - 美国 | US - zhuhai.uk 02
       - 美国 | US - zhuhai.uk 03
       - 美国 | US - zhuhai.uk 04
+      - 美国 | US - zhuhai.uk 05
+      - 美国 | US - zhuhai.uk 06
+      - 美国 | US - zhuhai.uk 07
       - 美国 | [freeSub] A+🟢🇺🇸mob_dokng.com_67802e55 | 1032ms
       - 美国 | [freeSub] D🔴🇺🇸hos[📺]_dokng.com_8e0f16b9 | 3408ms
       - 美国 | [freeSub] D🔴🇺🇸hos_dokng.com_034ba6dd | 2687ms
-      - 美国 | [Eternity] 🇺🇸US-176.116.32.18-0158 | 132.892MB | ⚡1154.7Mbps
-      - 美国 | [Eternity] 🇺🇸US-185.155.103.209-0215 | 124.864MB | ⚡1569.7Mbps
-      - 美国 | [Eternity] 🇺🇸US-193.151.160.9-0173 | 126.088MB | ⚡1055.4Mbps
-      - 美国 | [Eternity] 🇺🇸US-193.151.163.18-0175 | 137.469MB | ⚡1824.5Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.18-5517 | 148.777MB | ⚡1160.7Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.45-5525 | 118.534MB | ⚡1121.2Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.63-0199 | 137.387MB | ⚡1366.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.72-5528 | 118.051MB | ⚡1277.3Mbps
-      - 美国 | [Eternity] 🇺🇸US-45.86.49.9-0147 | 153.513MB | ⚡1123.5Mbps
-      - 美国 | [Eternity] 🇺🇸US-62.169.132.209-0211 | 87.258MB | ⚡1145.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-62.169.132.9-0265 | 111.35MB | ⚡1225.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-68.67.199.108-0141 | 138.042MB | ⚡1371.8Mbps
-      - 美国 | [Eternity] 🇺🇸US-76.9.109.72-0225 | 180.999MB | ⚡1406.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-76.9.109.9-0250 | 217.369MB | ⚡1161.9Mbps
+      - 美国 | [Eternity] 🇺🇸US-158.173.4.209-0151 | 198.2MB | ⚡928.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-176.116.32.18-0191 | 74.221MB | ⚡915.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-185.230.230.18-0175 | 99.015MB | ⚡982.1Mbps
+      - 美国 | [Eternity] 🇺🇸US-193.151.160.18-0201 | 182.569MB | ⚡924.3Mbps
+      - 美国 | [Eternity] 🇺🇸US-207.210.125.36-0159 | 99.44MB | ⚡1105.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-40.27.216.9-0176 | 183.437MB | ⚡1017.3Mbps
+      - 美国 | [Eternity] 🇺🇸US-45.86.51.18-0181 | 135.378MB | ⚡940.7Mbps
+      - 美国 | [Eternity] 🇺🇸US-68.67.199.108-0166 | 248.922MB | ⚡1215.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-68.67.199.225-0173 | 230.805MB | ⚡1273.8Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.18-0147 | 219.637MB | ⚡969.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.27-0153 | 201.302MB | ⚡1116.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.36-0150 | 171.861MB | ⚡1034.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.45-0152 | 193.075MB | ⚡1276.6Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.63-0155 | 174.979MB | ⚡1162.6Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.72-0148 | 168.362MB | ⚡1233.8Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.81-0146 | 222.808MB | ⚡1047.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.9-0145 | 244.454MB | ⚡1087.4Mbps
       - 美国 | 🇺🇸 美国 01
       - 美国 | 🇺🇸 美国 02
-      - 美国 | 🇺🇸 美国 03
-      - 美国 | 🇺🇸 美国 04
-      - 美国 | 🇺🇸 美国 05
-      - 美国 | 🇺🇸 美国 06
-      - 美国 | 🇺🇸 美国 14
-      - 美国 | 🇺🇸 美国 16
+      - 美国 | 🇺🇸 美国 10
+      - 美国 | 🇺🇸 美国 11
+      - 美国 | 🇺🇸 美国 12
       - 美国 | [free18] 🇺🇸_美国 (2) | 1489ms
       - 美国 | [free18] 🇺🇸_美国 (4) | 1411ms
       - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_f66e3105 | 1790ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e49a43e6 | 1911ms
-      - 美国 | 🇺🇸 美国 20
-      - 美国 | 🇺🇸 美国 23
+      - 美国 | 🇺🇸 美国 13
       - 美国 | [ermaozi] 🇺🇸 美国 | USA 30 | 826ms
-      - 美国 | [ermaozi] 🇺🇸 美国 | USA 4 | ⚡1083.1Mbps
-      - 美国 | [ermaozi] 🇺🇸 美国 | USA 6 | ⚡1182.4Mbps
-      - 美国 | [ermaozi] 🇺🇸 美国 | USA | ⚡1656.2Mbps
-      - 美国 | [ermaozi] 🇺🇸US_2|2.1MB/s | ⚡1551Mbps
-      - 美国 | [ermaozi] 🇺🇸US_4|3.7MB/s | ⚡1352Mbps
-      - 美国 | [ermaozi] 🇺🇸US_7|3.3MB/s | ⚡1452.9Mbps
       - 美国 | [freeSub] C🟠🇺🇸hos[🤖🎵🎮✈️]_dokng.com_d8223035 | 2244ms
       - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_97d00c95 | 2229ms
-      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4f91bcdf | ⚡1308.2Mbps
-      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🧩📺]_dokng.com_372232fb | ⚡1383.2Mbps
-      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1c98c17a | ⚡1229.6Mbps
+      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🧩📺]_dokng.com_ed80206b | ⚡888.1Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_77cfa99c | ⚡1494.5Mbps
+      - 美国 | 🇺🇸 美国 03
+      - 美国 | 🇺🇸 美国 04
+      - 美国 | 🇺🇸 美国 05
+      - 美国 | 🇺🇸 美国 06
       - 美国 | 🇺🇸 美国 07
       - 美国 | 🇺🇸 美国 08
       - 美国 | 🇺🇸 美国 09
-      - 美国 | 🇺🇸 美国 10
-      - 美国 | 🇺🇸 美国 11
-      - 美国 | 🇺🇸 美国 12
-      - 美国 | 🇺🇸 美国 13
+      - 美国 | 🇺🇸 美国 14
       - 美国 | 🇺🇸 美国 15
+      - 美国 | 🇺🇸 美国 16
       - 美国 | 🇺🇸 美国 17
-      - 美国 | 🇺🇸 美国 18
-      - 美国 | 🇺🇸 美国 19
-      - 美国 | 🇺🇸 美国 21
-      - 美国 | 🇺🇸 美国 22
       - 德国 | [ermaozi] 🇩🇪DE_2|1.5MB/s | 1003ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮📺]_dokng.com_73137a44 | 1799ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655 | 1745ms
+      - 德国 | DE - zhuhai.uk
       - 德国 | 🇩🇪 德国 01
       - 德国 | 🇩🇪 德国 02
       - 德国 | 🇩🇪 德国 03
       - 德国 | 🇩🇪 德国 04
       - 德国 | 🇩🇪 德国 05
-      - 德国 | 🇩🇪 德国 10
-      - 德国 | 🇩🇪 德国 11
-      - 德国 | 🇩🇪 德国 13
-      - 德国 | 🇩🇪 德国 14
+      - 德国 | 🇩🇪 德国 06
+      - 德国 | 🇩🇪 德国 08
+      - 德国 | DE - zhuhai.uk 02
       - 德国 | [freeSub] A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970 | 3959ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_73f56ac2 | 2729ms
       - 德国 | [roosterkid] 🇩🇪[openproxylist.com] vless-DE (8) | 3213ms
-      - 德国 | DE - zhuhai.uk
       - 德国 | DE - zhuhai.uk 01
-      - 德国 | DE - zhuhai.uk 02
-      - 德国 | 🇩🇪 德国 06
       - 德国 | 🇩🇪 德国 07
-      - 德国 | 🇩🇪 德国 08
       - 德国 | 🇩🇪 德国 09
+      - 德国 | 🇩🇪 德国 10
+      - 德国 | 🇩🇪 德国 11
       - 德国 | 🇩🇪 德国 12
-      - 德国 | 🇩🇪 德国 15
-      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #3 | ⚡1673.9Mbps'
-      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #4 | ⚡1368.1Mbps'
-      - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡1155.8Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.135-0162 | 180.434MB | ⚡1067.8Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.144-0188 | 192.114MB | ⚡1277.9Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.162-0172 | 187.144MB | ⚡1073.5Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.189-0181 | 168.239MB | ⚡1164.6Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.216-0152 | 176.581MB | ⚡1083.2Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.225-0177 | 158.56MB | ⚡1398.1Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.234-0168 | 152.301MB | ⚡1039.4Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.45-0191 | 193.884MB | ⚡1240.2Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.81-0174 | 122.745MB | ⚡1239.8Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.90-0183 | 126.917MB | ⚡1516.2Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.99-0176 | 106.878MB | ⚡1265.1Mbps
+      - 德国 | 🇩🇪 德国 13
       - 加拿大 | CA - zhuhai.uk
+      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #2 | ⚡954.1Mbps'
+      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #3 | ⚡982.2Mbps'
+      - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡939.4Mbps
+      - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1626... | ⚡1187.1Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.135-0225 | 142.372MB | ⚡1045.5Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.144-0165 | 92.451MB | ⚡950.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.162-5563 | 75.381MB | ⚡1117.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.180-0242 | 127.476MB | ⚡970Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.189-0199 | 127.476MB | ⚡1006.4Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.225-0258 | 145.23MB | ⚡939.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.234-0174 | 153.107MB | ⚡1129.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.45-0184 | 114.433MB | ⚡926.1Mbps
       - 加拿大 | 🇨🇦 加拿大 01
       - 加拿大 | 🇨🇦 加拿大 02
       - 加拿大 | 🇨🇦 加拿大 03
       - 加拿大 | 🇨🇦 加拿大 04
-      - 加拿大 | 🇨🇦 加拿大 05
-      - 加拿大 | 🇨🇦 加拿大 06
-      - 加拿大 | 🇨🇦 加拿大 08
-      - 加拿大 | 🇨🇦 加拿大 11
-      - 加拿大 | 🇨🇦 加拿大 12
-      - 加拿大 | [freeSub] C🟠🇨🇦hos[🤖💬🎵🎮]_dokng.com_d6373ece | ⚡1185.9Mbps
       - 加拿大 | 🇨🇦 加拿大 07
-      - 加拿大 | [roosterkid] 🇨🇦[openproxylist.com] vmess-CA | ⚡1598.4Mbps
+      - 加拿大 | 🇨🇦 加拿大 08
       - 加拿大 | 🇨🇦 加拿大 09
       - 加拿大 | 🇨🇦 加拿大 10
-      - 加拿大 | 🇨🇦 加拿大 13
+      - 加拿大 | 🇨🇦 加拿大 05
+      - 加拿大 | 🇨🇦 加拿大 06
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -1623,12 +1532,13 @@ proxy-groups:
     proxies:
       - 香港 | [freeSub] D🔴🇭🇰hos[🔮🧩📺🎵]_dokng.com_8653efaf | 1629ms
       - 香港 | [zhuhaiuk] HK - zhuhai.uk | 2716ms
+      - 香港 | 🇭🇰 香港 02
       - 香港 | HK - zhuhai.uk
       - 香港 | HK - zhuhai.uk 02
       - 香港 | 🇭🇰 香港 01
-      - 香港 | 🇭🇰 香港 02
       - 日本 | [freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 2722ms
       - 日本 | JP - zhuhai.uk
+      - 日本 | JP - zhuhai.uk 02
       - 日本 | [roosterkid] 🇯🇵[openproxylist.com] ss-JP (23) | 2330ms
       - 日本 | 🇯🇵 日本 01
       - 日本 | 🇯🇵 日本 02
@@ -1637,7 +1547,6 @@ proxy-groups:
       - 日本 | 🇯🇵 日本 05
       - 日本 | 🇯🇵 日本 06
       - 日本 | 🇯🇵 日本 07
-      - 日本 | 🇯🇵 日本 08
       - 日本 | 🇯🇵 日本 09
       - 日本 | 🇯🇵 日本 10
       - 日本 | 🇯🇵 日本 11
@@ -1648,152 +1557,148 @@ proxy-groups:
       - 日本 | 🇯🇵 日本 16
       - 日本 | 🇯🇵 日本 17
       - 日本 | 🇯🇵 日本 18
-      - 日本 | JP - zhuhai.uk 02
+      - 日本 | 🇯🇵 日本 19
+      - 日本 | 🇯🇵 日本 20
+      - 日本 | 🇯🇵 日本 08
+      - 日本 | 🇯🇵 日本 21
       - 台湾 | TW - zhuhai.uk
+      - 台湾 | TW - zhuhai.uk 03
       - 台湾 | [freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 1024ms
       - 台湾 | [freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 1250ms
-      - 台湾 | 🇹🇼 台湾 01
       - 新加坡 | [freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_a87f03d8 | 2567ms
-      - 新加坡 | SG - zhuhai.uk
       - 新加坡 | SG - zhuhai.uk 02
+      - 新加坡 | SG - zhuhai.uk
       - 新加坡 | 🇸🇬 新加坡 01
       - 新加坡 | 🇸🇬 新加坡 02
       - 新加坡 | 🇸🇬 新加坡 03
-      - 新加坡 | 🇸🇬 新加坡 04
       - 美国 | [freeSub] A🟢🇺🇸res[🐙]_dokng.com_0e9eade7 | 1809ms
       - 美国 | [freeSub] C🟠🇺🇸hos[🎞️🐙]_dokng.com_2ac030ca | 2155ms
-      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮📺]_dokng.com_fa7e457f | ⚡1044.8Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f | 741ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7cf8e909 | ⚡1315.5Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7d00483b | 3483ms
-      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | ⚡2165.7Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | ⚡1179.2Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d629b5bf | 1044ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486 | 960ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | ⚡919.4Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_59bac774 | ⚡929.3Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d8180cd | ⚡896.7Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_652faead | ⚡902.4Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82 | ⚡923.2Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a773897f | ⚡901.8Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b4996704 | ⚡888.9Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c5f6d8b6 | ⚡902.2Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_f4c769cd | ⚡885.9Mbps
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms
       - 美国 | [freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_61998187 | 1055ms
       - 美国 | [zhuhaiuk] US - zhuhai.uk 02 | 2064ms
+      - 美国 | [zhuhaiuk] US - zhuhai.uk 05 | ⚡1045.9Mbps
       - 美国 | US - zhuhai.uk
       - 美国 | US - zhuhai.uk 02
       - 美国 | US - zhuhai.uk 03
       - 美国 | US - zhuhai.uk 04
+      - 美国 | US - zhuhai.uk 05
+      - 美国 | US - zhuhai.uk 06
+      - 美国 | US - zhuhai.uk 07
       - 美国 | [freeSub] A+🟢🇺🇸mob_dokng.com_67802e55 | 1032ms
       - 美国 | [freeSub] D🔴🇺🇸hos[📺]_dokng.com_8e0f16b9 | 3408ms
       - 美国 | [freeSub] D🔴🇺🇸hos_dokng.com_034ba6dd | 2687ms
-      - 美国 | [Eternity] 🇺🇸US-176.116.32.18-0158 | 132.892MB | ⚡1154.7Mbps
-      - 美国 | [Eternity] 🇺🇸US-185.155.103.209-0215 | 124.864MB | ⚡1569.7Mbps
-      - 美国 | [Eternity] 🇺🇸US-193.151.160.9-0173 | 126.088MB | ⚡1055.4Mbps
-      - 美国 | [Eternity] 🇺🇸US-193.151.163.18-0175 | 137.469MB | ⚡1824.5Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.18-5517 | 148.777MB | ⚡1160.7Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.45-5525 | 118.534MB | ⚡1121.2Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.63-0199 | 137.387MB | ⚡1366.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-40.27.216.72-5528 | 118.051MB | ⚡1277.3Mbps
-      - 美国 | [Eternity] 🇺🇸US-45.86.49.9-0147 | 153.513MB | ⚡1123.5Mbps
-      - 美国 | [Eternity] 🇺🇸US-62.169.132.209-0211 | 87.258MB | ⚡1145.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-62.169.132.9-0265 | 111.35MB | ⚡1225.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-68.67.199.108-0141 | 138.042MB | ⚡1371.8Mbps
-      - 美国 | [Eternity] 🇺🇸US-76.9.109.72-0225 | 180.999MB | ⚡1406.1Mbps
-      - 美国 | [Eternity] 🇺🇸US-76.9.109.9-0250 | 217.369MB | ⚡1161.9Mbps
+      - 美国 | [Eternity] 🇺🇸US-158.173.4.209-0151 | 198.2MB | ⚡928.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-176.116.32.18-0191 | 74.221MB | ⚡915.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-185.230.230.18-0175 | 99.015MB | ⚡982.1Mbps
+      - 美国 | [Eternity] 🇺🇸US-193.151.160.18-0201 | 182.569MB | ⚡924.3Mbps
+      - 美国 | [Eternity] 🇺🇸US-207.210.125.36-0159 | 99.44MB | ⚡1105.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-40.27.216.9-0176 | 183.437MB | ⚡1017.3Mbps
+      - 美国 | [Eternity] 🇺🇸US-45.86.51.18-0181 | 135.378MB | ⚡940.7Mbps
+      - 美国 | [Eternity] 🇺🇸US-68.67.199.108-0166 | 248.922MB | ⚡1215.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-68.67.199.225-0173 | 230.805MB | ⚡1273.8Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.18-0147 | 219.637MB | ⚡969.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.27-0153 | 201.302MB | ⚡1116.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.36-0150 | 171.861MB | ⚡1034.2Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.45-0152 | 193.075MB | ⚡1276.6Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.63-0155 | 174.979MB | ⚡1162.6Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.72-0148 | 168.362MB | ⚡1233.8Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.81-0146 | 222.808MB | ⚡1047.4Mbps
+      - 美国 | [Eternity] 🇺🇸US-76.9.109.9-0145 | 244.454MB | ⚡1087.4Mbps
       - 美国 | 🇺🇸 美国 01
       - 美国 | 🇺🇸 美国 02
-      - 美国 | 🇺🇸 美国 03
-      - 美国 | 🇺🇸 美国 04
-      - 美国 | 🇺🇸 美国 05
-      - 美国 | 🇺🇸 美国 06
-      - 美国 | 🇺🇸 美国 14
-      - 美国 | 🇺🇸 美国 16
+      - 美国 | 🇺🇸 美国 10
+      - 美国 | 🇺🇸 美国 11
+      - 美国 | 🇺🇸 美国 12
       - 美国 | [free18] 🇺🇸_美国 (2) | 1489ms
       - 美国 | [free18] 🇺🇸_美国 (4) | 1411ms
       - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_f66e3105 | 1790ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e49a43e6 | 1911ms
-      - 美国 | 🇺🇸 美国 20
-      - 美国 | 🇺🇸 美国 23
+      - 美国 | 🇺🇸 美国 13
       - 美国 | [ermaozi] 🇺🇸 美国 | USA 30 | 826ms
-      - 美国 | [ermaozi] 🇺🇸 美国 | USA 4 | ⚡1083.1Mbps
-      - 美国 | [ermaozi] 🇺🇸 美国 | USA 6 | ⚡1182.4Mbps
-      - 美国 | [ermaozi] 🇺🇸 美国 | USA | ⚡1656.2Mbps
-      - 美国 | [ermaozi] 🇺🇸US_2|2.1MB/s | ⚡1551Mbps
-      - 美国 | [ermaozi] 🇺🇸US_4|3.7MB/s | ⚡1352Mbps
-      - 美国 | [ermaozi] 🇺🇸US_7|3.3MB/s | ⚡1452.9Mbps
       - 美国 | [freeSub] C🟠🇺🇸hos[🤖🎵🎮✈️]_dokng.com_d8223035 | 2244ms
       - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_97d00c95 | 2229ms
-      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4f91bcdf | ⚡1308.2Mbps
-      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🧩📺]_dokng.com_372232fb | ⚡1383.2Mbps
-      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1c98c17a | ⚡1229.6Mbps
+      - 美国 | [freeSub] C🟠🇺🇸hos[🤖💬🧩📺]_dokng.com_ed80206b | ⚡888.1Mbps
+      - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_77cfa99c | ⚡1494.5Mbps
+      - 美国 | 🇺🇸 美国 03
+      - 美国 | 🇺🇸 美国 04
+      - 美国 | 🇺🇸 美国 05
+      - 美国 | 🇺🇸 美国 06
       - 美国 | 🇺🇸 美国 07
       - 美国 | 🇺🇸 美国 08
       - 美国 | 🇺🇸 美国 09
-      - 美国 | 🇺🇸 美国 10
-      - 美国 | 🇺🇸 美国 11
-      - 美国 | 🇺🇸 美国 12
-      - 美国 | 🇺🇸 美国 13
+      - 美国 | 🇺🇸 美国 14
       - 美国 | 🇺🇸 美国 15
+      - 美国 | 🇺🇸 美国 16
       - 美国 | 🇺🇸 美国 17
-      - 美国 | 🇺🇸 美国 18
-      - 美国 | 🇺🇸 美国 19
-      - 美国 | 🇺🇸 美国 21
-      - 美国 | 🇺🇸 美国 22
       - 德国 | [ermaozi] 🇩🇪DE_2|1.5MB/s | 1003ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮📺]_dokng.com_73137a44 | 1799ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655 | 1745ms
+      - 德国 | DE - zhuhai.uk
       - 德国 | 🇩🇪 德国 01
       - 德国 | 🇩🇪 德国 02
       - 德国 | 🇩🇪 德国 03
       - 德国 | 🇩🇪 德国 04
       - 德国 | 🇩🇪 德国 05
-      - 德国 | 🇩🇪 德国 10
-      - 德国 | 🇩🇪 德国 11
-      - 德国 | 🇩🇪 德国 13
-      - 德国 | 🇩🇪 德国 14
+      - 德国 | 🇩🇪 德国 06
+      - 德国 | 🇩🇪 德国 08
+      - 德国 | DE - zhuhai.uk 02
       - 德国 | [freeSub] A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970 | 3959ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_73f56ac2 | 2729ms
       - 德国 | [roosterkid] 🇩🇪[openproxylist.com] vless-DE (8) | 3213ms
-      - 德国 | DE - zhuhai.uk
       - 德国 | DE - zhuhai.uk 01
-      - 德国 | DE - zhuhai.uk 02
-      - 德国 | 🇩🇪 德国 06
       - 德国 | 🇩🇪 德国 07
-      - 德国 | 🇩🇪 德国 08
       - 德国 | 🇩🇪 德国 09
+      - 德国 | 🇩🇪 德国 10
+      - 德国 | 🇩🇪 德国 11
       - 德国 | 🇩🇪 德国 12
-      - 德国 | 🇩🇪 德国 15
-      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #3 | ⚡1673.9Mbps'
-      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #4 | ⚡1368.1Mbps'
-      - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡1155.8Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.135-0162 | 180.434MB | ⚡1067.8Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.144-0188 | 192.114MB | ⚡1277.9Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.162-0172 | 187.144MB | ⚡1073.5Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.189-0181 | 168.239MB | ⚡1164.6Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.216-0152 | 176.581MB | ⚡1083.2Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.225-0177 | 158.56MB | ⚡1398.1Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.234-0168 | 152.301MB | ⚡1039.4Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.45-0191 | 193.884MB | ⚡1240.2Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.81-0174 | 122.745MB | ⚡1239.8Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.90-0183 | 126.917MB | ⚡1516.2Mbps
-      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.99-0176 | 106.878MB | ⚡1265.1Mbps
+      - 德国 | 🇩🇪 德国 13
       - 加拿大 | CA - zhuhai.uk
+      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #2 | ⚡954.1Mbps'
+      - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #3 | ⚡982.2Mbps'
+      - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡939.4Mbps
+      - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1626... | ⚡1187.1Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.135-0225 | 142.372MB | ⚡1045.5Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.144-0165 | 92.451MB | ⚡950.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.162-5563 | 75.381MB | ⚡1117.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.180-0242 | 127.476MB | ⚡970Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.189-0199 | 127.476MB | ⚡1006.4Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.225-0258 | 145.23MB | ⚡939.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.234-0174 | 153.107MB | ⚡1129.7Mbps
+      - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.45-0184 | 114.433MB | ⚡926.1Mbps
       - 加拿大 | 🇨🇦 加拿大 01
       - 加拿大 | 🇨🇦 加拿大 02
       - 加拿大 | 🇨🇦 加拿大 03
       - 加拿大 | 🇨🇦 加拿大 04
-      - 加拿大 | 🇨🇦 加拿大 05
-      - 加拿大 | 🇨🇦 加拿大 06
-      - 加拿大 | 🇨🇦 加拿大 08
-      - 加拿大 | 🇨🇦 加拿大 11
-      - 加拿大 | 🇨🇦 加拿大 12
-      - 加拿大 | [freeSub] C🟠🇨🇦hos[🤖💬🎵🎮]_dokng.com_d6373ece | ⚡1185.9Mbps
       - 加拿大 | 🇨🇦 加拿大 07
-      - 加拿大 | [roosterkid] 🇨🇦[openproxylist.com] vmess-CA | ⚡1598.4Mbps
+      - 加拿大 | 🇨🇦 加拿大 08
       - 加拿大 | 🇨🇦 加拿大 09
       - 加拿大 | 🇨🇦 加拿大 10
-      - 加拿大 | 🇨🇦 加拿大 13
+      - 加拿大 | 🇨🇦 加拿大 05
+      - 加拿大 | 🇨🇦 加拿大 06
 rules:
   - MATCH,PROXY
