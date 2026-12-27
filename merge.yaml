@@ -450,7 +450,7 @@ proxies:
       Host: edge-hub-84t6p.pages.dev
 - name: edge-edge2
   type: vless
-  server: 162.159.38.1
+  server: yg1.ygkkk.dpdns.org
   port: 443
   uuid: 9f2c41a8-6b7e-4d1a-a3f5-8c9e2b7d6a41
   network: ws
