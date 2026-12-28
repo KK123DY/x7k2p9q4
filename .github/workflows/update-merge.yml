@@ -18,6 +18,7 @@ jobs:
         env:
           SUB_RAILGUN: ${{ secrets.SUB_RAILGUN }}
           SUB_ENZONIC: ${{ secrets.SUB_ENZONIC }}
+          SUB_MAUERFALL: ${{ secrets.SUB_MAUERFALL }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
