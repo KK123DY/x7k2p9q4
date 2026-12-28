@@ -4,6 +4,7 @@ from collections import Counter
 SOURCES = [
     ("railgun", os.environ.get("SUB_RAILGUN", "")),
     ("enzonic", os.environ.get("SUB_ENZONIC", "")),
+    ("mauerfall", os.environ.get("SUB_MAUERFALL", "")),
 ]
 
 def fetch(url):
