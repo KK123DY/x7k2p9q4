@@ -54,14 +54,22 @@ if not out:
     print("no nodes", file=sys.stderr); sys.exit(1)
 
 all_names = [p["name"] for p in out]
+LABELS = [("edge", "①自建edge"), ("mauerfall", "②MauerFall免费100G"),
+          ("railgun", "③Railgun免费10G"), ("enzonic", "④Enzonic免费100G")]
+groups = []
+for prefix, label in LABELS:
+    members = [n for n in all_names if n.startswith(prefix + "-")]
+    if members:
+        groups.append({"name": label, "type": "select", "proxies": members})
+group_names = [g["name"] for g in groups]
 config = {
     "mixed-port": 7890, "allow-lan": False, "mode": "rule",
     "log-level": "info", "ipv6": False,
     "proxies": out,
-    "proxy-groups": [
+    "proxy-groups": groups + [
         {"name": "AUTO", "type": "url-test", "proxies": all_names,
          "url": "http://www.gstatic.com/generate_204", "interval": 300, "tolerance": 50},
-        {"name": "SELECT", "type": "select", "proxies": ["AUTO"] + all_names + ["DIRECT"]},
+        {"name": "SELECT", "type": "select", "proxies":group_names +  ["AUTO"] + all_names + ["DIRECT"]},
     ],
     "rules": ["GEOIP,CN,DIRECT", "MATCH,SELECT"],
 }
