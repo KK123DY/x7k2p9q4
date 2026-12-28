@@ -368,6 +368,58 @@ proxies:
     path: /ws
     headers:
       Host: eu1.px.enzonic.com
+- name: enzonic-North America 1 · Reality
+  type: vless
+  server: na1.px.enzonic.com
+  port: 21400
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: tcp
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bYnM9XbrRXFi6VTzVBHXywF-IxE68GmecriVGhh_VyY
+    short-id: aa1b230b99a5d079
+- name: enzonic-North America 1 · Hysteria2
+  type: hysteria2
+  server: na1.px.enzonic.com
+  port: 21401
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  up: 45 Mbps
+  down: 45 Mbps
+  obfs: salamander
+  obfs-password: QnAi7LsZPUmK5b3awMQTUp2r
+  sni: na1.px.enzonic.com
+  alpn:
+  - h3
+- name: enzonic-North America 1 · Trojan
+  type: trojan
+  server: na1.px.enzonic.com
+  port: 21402
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  udp: true
+  sni: na1.px.enzonic.com
+  alpn:
+  - h2
+  - http/1.1
+- name: enzonic-North America 1 · WebSocket
+  type: vless
+  server: na1.px.enzonic.com
+  port: 21404
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: ws
+  udp: true
+  tls: true
+  servername: na1.px.enzonic.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: na1.px.enzonic.com
 - name: mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
   type: vless
   server: If it times out, it might be due to maintenance or an update. Please try
@@ -439,6 +491,55 @@ proxies:
     headers:
       Host: edge-hub-84t6p.pages.dev
 proxy-groups:
+- name: ①自建edge
+  type: select
+  proxies:
+  - edge-edge
+  - edge-edge1
+  - edge-edge2
+- name: ②MauerFall免费100G
+  type: select
+  proxies:
+  - mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
+  - mauerfall-[vless]🇺🇸Los Angeles 1.0× CF
+- name: ③Railgun免费10G
+  type: select
+  proxies:
+  - railgun-APAC 1 TLS
+  - railgun-APAC 2 TLS
+  - railgun-APAC 3 TLS
+  - railgun-US 1 TLS
+  - railgun-US 2 TLS
+  - railgun-US 3 TLS
+  - railgun-TW 1 TLS
+  - railgun-TW 2 TLS
+  - railgun-TW 3 TLS
+  - railgun-JP 1 TLS
+  - railgun-JP 2 TLS
+  - railgun-JP 3 TLS
+  - railgun-SG 1 TLS
+  - railgun-SG 2 TLS
+  - railgun-SG 3 TLS
+  - railgun-Download 1 TLS
+  - railgun-Download 2 TLS
+  - railgun-Download 3 TLS
+  - railgun-US Fixed 1 TLS
+  - railgun-US Fixed 2 TLS
+  - railgun-US Fixed 3 TLS
+  - railgun-TW Fixed 1 TLS
+  - railgun-TW Fixed 2 TLS
+  - railgun-TW Fixed 3 TLS
+- name: ④Enzonic免费100G
+  type: select
+  proxies:
+  - enzonic-Europe 1 · Reality
+  - enzonic-Europe 1 · Hysteria2
+  - enzonic-Europe 1 · Trojan
+  - enzonic-Europe 1 · WebSocket
+  - enzonic-North America 1 · Reality
+  - enzonic-North America 1 · Hysteria2
+  - enzonic-North America 1 · Trojan
+  - enzonic-North America 1 · WebSocket
 - name: AUTO
   type: url-test
   proxies:
@@ -470,6 +571,10 @@ proxy-groups:
   - enzonic-Europe 1 · Hysteria2
   - enzonic-Europe 1 · Trojan
   - enzonic-Europe 1 · WebSocket
+  - enzonic-North America 1 · Reality
+  - enzonic-North America 1 · Hysteria2
+  - enzonic-North America 1 · Trojan
+  - enzonic-North America 1 · WebSocket
   - mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
   - mauerfall-[vless]🇺🇸Los Angeles 1.0× CF
   - edge-edge
@@ -481,6 +586,10 @@ proxy-groups:
 - name: SELECT
   type: select
   proxies:
+  - ①自建edge
+  - ②MauerFall免费100G
+  - ③Railgun免费10G
+  - ④Enzonic免费100G
   - AUTO
   - railgun-APAC 1 TLS
   - railgun-APAC 2 TLS
@@ -510,6 +619,10 @@ proxy-groups:
   - enzonic-Europe 1 · Hysteria2
   - enzonic-Europe 1 · Trojan
   - enzonic-Europe 1 · WebSocket
+  - enzonic-North America 1 · Reality
+  - enzonic-North America 1 · Hysteria2
+  - enzonic-North America 1 · Trojan
+  - enzonic-North America 1 · WebSocket
   - mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
   - mauerfall-[vless]🇺🇸Los Angeles 1.0× CF
   - edge-edge
