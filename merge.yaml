@@ -368,58 +368,34 @@ proxies:
     path: /ws
     headers:
       Host: eu1.px.enzonic.com
-- name: enzonic-North America 1 · Reality
+- name: mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
   type: vless
-  server: na1.px.enzonic.com
-  port: 21400
-  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  server: If it times out, it might be due to maintenance or an update. Please try
+    refreshing your subscription and see if that helps.
+  port: 1
+  uuid: 500d4b21-0a8a-4895-81c0-304f21a04d44
+  alterId: 0
+  cipher: auto
+  udp: true
+  flow: null
+  encryption: none
+  tls: false
   network: tcp
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bYnM9XbrRXFi6VTzVBHXywF-IxE68GmecriVGhh_VyY
-    short-id: aa1b230b99a5d079
-- name: enzonic-North America 1 · Hysteria2
-  type: hysteria2
-  server: na1.px.enzonic.com
-  port: 21401
-  password: WUm8RVsZw2u4dG5MkaFTGcze
-  up: 45 Mbps
-  down: 45 Mbps
-  obfs: salamander
-  obfs-password: QnAi7LsZPUmK5b3awMQTUp2r
-  sni: na1.px.enzonic.com
-  alpn:
-  - h3
-- name: enzonic-North America 1 · Trojan
-  type: trojan
-  server: na1.px.enzonic.com
-  port: 21402
-  password: WUm8RVsZw2u4dG5MkaFTGcze
-  udp: true
-  sni: na1.px.enzonic.com
-  alpn:
-  - h2
-  - http/1.1
-- name: enzonic-North America 1 · WebSocket
+- name: mauerfall-[vless]🇺🇸Los Angeles 1.0× CF
   type: vless
-  server: na1.px.enzonic.com
-  port: 21404
-  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
-  network: ws
+  server: us.airchess.online
+  port: 443
+  uuid: 500d4b21-0a8a-4895-81c0-304f21a04d44
+  alterId: 0
+  cipher: auto
   udp: true
+  flow: null
+  encryption: none
   tls: true
-  servername: na1.px.enzonic.com
-  alpn:
-  - http/1.1
+  skip-cert-verify: false
+  servername: us.airchess.online
   client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: na1.px.enzonic.com
+  network: ws
 - name: edge-edge
   type: vless
   server: edge-hub-84t6p.pages.dev
@@ -494,10 +470,8 @@ proxy-groups:
   - enzonic-Europe 1 · Hysteria2
   - enzonic-Europe 1 · Trojan
   - enzonic-Europe 1 · WebSocket
-  - enzonic-North America 1 · Reality
-  - enzonic-North America 1 · Hysteria2
-  - enzonic-North America 1 · Trojan
-  - enzonic-North America 1 · WebSocket
+  - mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
+  - mauerfall-[vless]🇺🇸Los Angeles 1.0× CF
   - edge-edge
   - edge-edge1
   - edge-edge2
@@ -536,10 +510,8 @@ proxy-groups:
   - enzonic-Europe 1 · Hysteria2
   - enzonic-Europe 1 · Trojan
   - enzonic-Europe 1 · WebSocket
-  - enzonic-North America 1 · Reality
-  - enzonic-North America 1 · Hysteria2
-  - enzonic-North America 1 · Trojan
-  - enzonic-North America 1 · WebSocket
+  - mauerfall-[vless]By mauerfall.uk——如果超时可能是在维护麻烦稍等一下更新订阅试试
+  - mauerfall-[vless]🇺🇸Los Angeles 1.0× CF
   - edge-edge
   - edge-edge1
   - edge-edge2
