@@ -316,6 +316,58 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
+- name: enzonic-Europe 1 · Reality
+  type: vless
+  server: eu1.px.enzonic.com
+  port: 21400
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: tcp
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: h-GjgBS3iMXu4EIXedXB2k3IW3xaLcciEKjq3Wg5_kQ
+    short-id: 9d1a9ad0863f50b6
+- name: enzonic-Europe 1 · Hysteria2
+  type: hysteria2
+  server: eu1.px.enzonic.com
+  port: 21401
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  up: 45 Mbps
+  down: 45 Mbps
+  obfs: salamander
+  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
+  sni: eu1.px.enzonic.com
+  alpn:
+  - h3
+- name: enzonic-Europe 1 · Trojan
+  type: trojan
+  server: eu1.px.enzonic.com
+  port: 21402
+  password: WUm8RVsZw2u4dG5MkaFTGcze
+  udp: true
+  sni: eu1.px.enzonic.com
+  alpn:
+  - h2
+  - http/1.1
+- name: enzonic-Europe 1 · WebSocket
+  type: vless
+  server: eu1.px.enzonic.com
+  port: 21404
+  uuid: e235b3bf-8234-46ad-8490-96cf75521e88
+  network: ws
+  udp: true
+  tls: true
+  servername: eu1.px.enzonic.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: eu1.px.enzonic.com
 - name: enzonic-North America 1 · Reality
   type: vless
   server: na1.px.enzonic.com
@@ -480,6 +532,10 @@ proxy-groups:
 - name: ④Enzonic免费100G
   type: select
   proxies:
+  - enzonic-Europe 1 · Reality
+  - enzonic-Europe 1 · Hysteria2
+  - enzonic-Europe 1 · Trojan
+  - enzonic-Europe 1 · WebSocket
   - enzonic-North America 1 · Reality
   - enzonic-North America 1 · Hysteria2
   - enzonic-North America 1 · Trojan
@@ -511,6 +567,10 @@ proxy-groups:
   - railgun-TW Fixed 1 TLS
   - railgun-TW Fixed 2 TLS
   - railgun-TW Fixed 3 TLS
+  - enzonic-Europe 1 · Reality
+  - enzonic-Europe 1 · Hysteria2
+  - enzonic-Europe 1 · Trojan
+  - enzonic-Europe 1 · WebSocket
   - enzonic-North America 1 · Reality
   - enzonic-North America 1 · Hysteria2
   - enzonic-North America 1 · Trojan
@@ -555,6 +615,10 @@ proxy-groups:
   - railgun-TW Fixed 1 TLS
   - railgun-TW Fixed 2 TLS
   - railgun-TW Fixed 3 TLS
+  - enzonic-Europe 1 · Reality
+  - enzonic-Europe 1 · Hysteria2
+  - enzonic-Europe 1 · Trojan
+  - enzonic-Europe 1 · WebSocket
   - enzonic-North America 1 · Reality
   - enzonic-North America 1 · Hysteria2
   - enzonic-North America 1 · Trojan
