@@ -13,10 +13,10 @@ proxies:
     username: socks
   - name: 香港 | HK - zhuhai.uk
     type: socks5
-    server: 8.217.208.190
-    port: 3060
-    username: '123'
-    password: '123'
+    server: 47.242.19.215
+    port: 8899
+    username: admin
+    password: admin
   - name: 香港 | 🇭🇰 香港 01
     type: ss
     server: 151.247.44.9
@@ -69,19 +69,6 @@ proxies:
     type: http
   - name: 日本 | JP - zhuhai.uk
     type: http
-    server: 14.137.237.91
-    port: 443
-    tls: true
-    skip-cert-verify: true
-  - name: 日本 | JP - zhuhai.uk 02
-    type: http
-    server: fan.571589.xyz
-    port: 443
-    username: bnVsbDpudWxs
-    tls: true
-    sni: fan.571589.xyz
-  - name: 日本 | JP - zhuhai.uk 03
-    type: http
     server: jpgmo101-cdn-route.couldflare-cdn.com
     port: 443
     username: mrwdfNTD8M79LCukCieldrqZWqs=
@@ -89,12 +76,19 @@ proxies:
     tls: true
     sni: jpgmo101-cdn-route.couldflare-cdn.com
     skip-cert-verify: true
-  - name: 日本 | JP - zhuhai.uk 04
+  - name: 日本 | JP - zhuhai.uk 02
     type: http
-    server: 14.137.237.91
+    server: fan.587475.xyz
     port: 443
     tls: true
-    sni: 14.137.237.91
+  - name: 日本 | JP - zhuhai.uk 03
+    type: http
+    server: jpgmo102-cdn-route.couldflare-cdn.com
+    port: 443
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    password: exaxgqkKkd0TAMrCxeonWg==
+    tls: true
+    sni: jpgmo102-cdn-route.couldflare-cdn.com
     skip-cert-verify: true
   - name: 日本 | [freeSub] U⚪🇯🇵ukn_dokng.com_4900a88a | 3027ms
     password: EGJDy5Kg
@@ -343,27 +337,6 @@ proxies:
     sni: 154.26.139.29
     tls: true
     type: http
-  - name: 新加坡 | SG - zhuhai.uk
-    type: http
-    server: 154.26.138.216
-    port: 443
-    tls: true
-    sni: 154.26.138.216
-    skip-cert-verify: true
-  - name: 新加坡 | SG - zhuhai.uk 02
-    type: http
-    server: 213.35.107.110
-    port: 443
-    tls: true
-    sni: 213.35.107.110
-    skip-cert-verify: true
-  - name: 新加坡 | SG - zhuhai.uk 03
-    type: http
-    server: 154.26.139.27
-    port: 443
-    tls: true
-    sni: 154.26.139.27
-    skip-cert-verify: true
   - name: 新加坡 | [freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 2916ms
     password: c0a34a
     port: 62000
@@ -405,6 +378,23 @@ proxies:
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+  - name: 新加坡 | SG - zhuhai.uk
+    type: vless
+    server: 158.178.234.195
+    port: 35462
+    uuid: d6e1512f-80c7-4135-bda3-c11ebd1a5921
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 158.178.234.195
+  - name: 新加坡 | SG - zhuhai.uk 02
+    type: vless
+    server: 158.178.234.195
+    port: 35462
+    uuid: d6e1512f-80c7-4135-bda3-c11ebd1a5921
+    network: ws
+    ws-opts: null
   - name: 新加坡 | 🇸🇬 新加坡 06
     type: vless
     server: of.interviewpig.xyz
@@ -755,29 +745,49 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 美国 | US - zhuhai.uk 02
+  - name: 美国 | US - zhuhai.uk
     type: http
-    server: 172.64.69.89
-    port: 443
+    server: 138.199.35.213
+    port: 9002
     username: 'null'
     password: 'null'
     tls: true
-    sni: 172.64.69.89
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk 02
+    type: http
+    server: 198.44.139.43
+    port: 9443
+    tls: true
+    sni: 198.44.139.43
     skip-cert-verify: true
   - name: 美国 | US - zhuhai.uk 03
     type: http
-    server: 172.64.68.89
-    port: 443
+    server: 138.199.35.216
+    port: 9002
     username: 'null'
-    password: 'null'
+    password: None
     tls: true
     skip-cert-verify: true
   - name: 美国 | US - zhuhai.uk 04
     type: http
-    server: 138.199.35.205
+    server: 138.199.35.203
     port: 9002
     tls: true
-    sni: 138.199.35.205
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk 05
+    type: http
+    server: 138.199.35.216
+    port: 9002
+    username: 'null'
+    password: 'null'
+    tls: true
+    skip-cert-verify: true
+  - name: 美国 | US - zhuhai.uk 06
+    type: http
+    server: 138.199.35.207
+    port: 9002
+    tls: true
+    sni: 138.199.35.207
     skip-cert-verify: true
   - name: 美国 | [freeSub] A+🟢🇺🇸mob[📺]_dokng.com_a81b464f | 2157ms
     password: tta09q3b
@@ -1021,20 +1031,6 @@ proxies:
       path: /ws
       headers:
         Host: imaginary-warren.video-streams.org
-  - name: 美国 | US - zhuhai.uk 06
-    type: vless
-    server: barbered-mattocks.video-streams.org
-    port: 443
-    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-    udp: true
-    network: ws
-    tls: true
-    servername: barbered-mattocks.video-streams.org
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-      headers:
-        Host: barbered-mattocks.video-streams.org
   - name: 美国 | 🇺🇸 美国 11
     type: vless
     server: 199.232.153.242
@@ -1112,6 +1108,13 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
+  - name: 德国 | DE - zhuhai.uk
+    type: anytls
+    server: male.windd.pics
+    port: 34027
+    password: 501360df-b016-4a2f-afad-bfc224b19253
+    udp: true
+    skip-cert-verify: true
   - name: 德国 | [ermaozi] DE_speednode_0006 | 1834ms
     password: None
     port: 443
@@ -1163,28 +1166,6 @@ proxies:
     udp: true
     username: null
     x-toolall-mihomo: true
-  - name: 德国 | DE - zhuhai.uk
-    type: http
-    server: 159.69.94.125
-    port: 443
-    tls: true
-    sni: 159.69.94.125
-    skip-cert-verify: true
-  - name: 德国 | DE - zhuhai.uk 02
-    type: http
-    server: 213.109.163.119
-    port: 443
-    username: 'null'
-    password: 'null'
-    tls: true
-    sni: 213.109.163.119
-    skip-cert-verify: true
-  - name: 德国 | DE - zhuhai.uk 03
-    type: http
-    server: 158.173.154.3
-    port: 9002
-    tls: true
-    skip-cert-verify: true
   - name: 德国 | 🇩🇪 德国 13
     type: hysteria2
     server: 89.163.239.238
@@ -1388,12 +1369,6 @@ proxies:
     udp: true
     tls: true
     servername: xmfhlpy.com
-  - name: 加拿大 | CA - zhuhai.uk
-    type: http
-    server: 142.44.210.129
-    port: 443
-    tls: true
-    skip-cert-verify: true
   - name: '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #1 | ⚡636.7Mbps'
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1531,7 +1506,6 @@ proxy-groups:
       - 日本 | JP - zhuhai.uk
       - 日本 | JP - zhuhai.uk 02
       - 日本 | JP - zhuhai.uk 03
-      - 日本 | JP - zhuhai.uk 04
       - 日本 | [freeSub] U⚪🇯🇵ukn_dokng.com_4900a88a | 3027ms
       - 日本 | [zhuhaiuk] JP - zhuhai.uk 05 | 3112ms
       - 日本 | 🇯🇵 日本 01
@@ -1567,15 +1541,14 @@ proxy-groups:
       - 新加坡 | [freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b453c6fe | 1523ms
       - 新加坡 | [freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e6a7a0c3 | 1611ms
       - 新加坡 | [freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_4717dfbd | 1950ms
-      - 新加坡 | SG - zhuhai.uk
-      - 新加坡 | SG - zhuhai.uk 02
-      - 新加坡 | SG - zhuhai.uk 03
       - 新加坡 | [freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 2916ms
       - 新加坡 | 🇸🇬 新加坡 01
       - 新加坡 | 🇸🇬 新加坡 02
       - 新加坡 | 🇸🇬 新加坡 03
       - 新加坡 | 🇸🇬 新加坡 04
       - 新加坡 | 🇸🇬 新加坡 05
+      - 新加坡 | SG - zhuhai.uk
+      - 新加坡 | SG - zhuhai.uk 02
       - 新加坡 | 🇸🇬 新加坡 06
       - 新加坡 | 🇸🇬 新加坡 07
       - 美国 | [ermaozi] US_speednode_0186 | ⚡811.9Mbps
@@ -1615,9 +1588,12 @@ proxy-groups:
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 1377ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_eb1387d5 | ⚡738.6Mbps
       - 美国 | [NoMoreWalls] US_speednode_0235 | 1454ms
+      - 美国 | US - zhuhai.uk
       - 美国 | US - zhuhai.uk 02
       - 美国 | US - zhuhai.uk 03
       - 美国 | US - zhuhai.uk 04
+      - 美国 | US - zhuhai.uk 05
+      - 美国 | US - zhuhai.uk 06
       - 美国 | [freeSub] A+🟢🇺🇸mob[📺]_dokng.com_a81b464f | 2157ms
       - 美国 | [ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... | ⚡643.5Mbps
       - '美国 | [ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1627... #1 | ⚡1523.7Mbps'
@@ -1650,22 +1626,19 @@ proxy-groups:
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6f36651a | 2014ms
       - 美国 | [zhuhaiuk] US - zhuhai.uk | 1688ms
       - 美国 | US - zhuhai.uk 01
-      - 美国 | US - zhuhai.uk 06
       - 美国 | 🇺🇸 美国 11
       - 美国 | 🇺🇸 美国 12
       - 美国 | 🇺🇸 美国 14
       - 美国 | 🇺🇸 美国 16
       - 美国 | 🇺🇸 美国 17
       - 美国 | 🇺🇸 美国 10
+      - 德国 | DE - zhuhai.uk
       - 德国 | [ermaozi] DE_speednode_0006 | 1834ms
       - 德国 | [ermaozi] DE_speednode_0007 | 1640ms
       - 德国 | [ermaozi] DE_speednode_0008 | 2589ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_92e8593b | 1117ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a | 1411ms
       - 德国 | [NoMoreWalls] 🇩🇪DE_14|1.9MB/s|K001-260618 | ⚡2081.1Mbps
-      - 德国 | DE - zhuhai.uk
-      - 德国 | DE - zhuhai.uk 02
-      - 德国 | DE - zhuhai.uk 03
       - 德国 | 🇩🇪 德国 13
       - 德国 | 🇩🇪 德国 01
       - 德国 | 🇩🇪 德国 02
@@ -1687,7 +1660,6 @@ proxy-groups:
       - 德国 | 🇩🇪 德国 09
       - 德国 | 🇩🇪 德国 10
       - 德国 | 🇩🇪 德国 17
-      - 加拿大 | CA - zhuhai.uk
       - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #1 | ⚡636.7Mbps'
       - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡759.4Mbps
       - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.126-5137 | 118.171MB | ⚡1001.1Mbps
@@ -1723,7 +1695,6 @@ proxy-groups:
       - 日本 | JP - zhuhai.uk
       - 日本 | JP - zhuhai.uk 02
       - 日本 | JP - zhuhai.uk 03
-      - 日本 | JP - zhuhai.uk 04
       - 日本 | [freeSub] U⚪🇯🇵ukn_dokng.com_4900a88a | 3027ms
       - 日本 | [zhuhaiuk] JP - zhuhai.uk 05 | 3112ms
       - 日本 | 🇯🇵 日本 01
@@ -1759,15 +1730,14 @@ proxy-groups:
       - 新加坡 | [freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b453c6fe | 1523ms
       - 新加坡 | [freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e6a7a0c3 | 1611ms
       - 新加坡 | [freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_4717dfbd | 1950ms
-      - 新加坡 | SG - zhuhai.uk
-      - 新加坡 | SG - zhuhai.uk 02
-      - 新加坡 | SG - zhuhai.uk 03
       - 新加坡 | [freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 2916ms
       - 新加坡 | 🇸🇬 新加坡 01
       - 新加坡 | 🇸🇬 新加坡 02
       - 新加坡 | 🇸🇬 新加坡 03
       - 新加坡 | 🇸🇬 新加坡 04
       - 新加坡 | 🇸🇬 新加坡 05
+      - 新加坡 | SG - zhuhai.uk
+      - 新加坡 | SG - zhuhai.uk 02
       - 新加坡 | 🇸🇬 新加坡 06
       - 新加坡 | 🇸🇬 新加坡 07
       - 美国 | [ermaozi] US_speednode_0186 | ⚡811.9Mbps
@@ -1807,9 +1777,12 @@ proxy-groups:
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 1377ms
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_eb1387d5 | ⚡738.6Mbps
       - 美国 | [NoMoreWalls] US_speednode_0235 | 1454ms
+      - 美国 | US - zhuhai.uk
       - 美国 | US - zhuhai.uk 02
       - 美国 | US - zhuhai.uk 03
       - 美国 | US - zhuhai.uk 04
+      - 美国 | US - zhuhai.uk 05
+      - 美国 | US - zhuhai.uk 06
       - 美国 | [freeSub] A+🟢🇺🇸mob[📺]_dokng.com_a81b464f | 2157ms
       - 美国 | [ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... | ⚡643.5Mbps
       - '美国 | [ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1627... #1 | ⚡1523.7Mbps'
@@ -1842,22 +1815,19 @@ proxy-groups:
       - 美国 | [freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6f36651a | 2014ms
       - 美国 | [zhuhaiuk] US - zhuhai.uk | 1688ms
       - 美国 | US - zhuhai.uk 01
-      - 美国 | US - zhuhai.uk 06
       - 美国 | 🇺🇸 美国 11
       - 美国 | 🇺🇸 美国 12
       - 美国 | 🇺🇸 美国 14
       - 美国 | 🇺🇸 美国 16
       - 美国 | 🇺🇸 美国 17
       - 美国 | 🇺🇸 美国 10
+      - 德国 | DE - zhuhai.uk
       - 德国 | [ermaozi] DE_speednode_0006 | 1834ms
       - 德国 | [ermaozi] DE_speednode_0007 | 1640ms
       - 德国 | [ermaozi] DE_speednode_0008 | 2589ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_92e8593b | 1117ms
       - 德国 | [freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a | 1411ms
       - 德国 | [NoMoreWalls] 🇩🇪DE_14|1.9MB/s|K001-260618 | ⚡2081.1Mbps
-      - 德国 | DE - zhuhai.uk
-      - 德国 | DE - zhuhai.uk 02
-      - 德国 | DE - zhuhai.uk 03
       - 德国 | 🇩🇪 德国 13
       - 德国 | 🇩🇪 德国 01
       - 德国 | 🇩🇪 德国 02
@@ -1879,7 +1849,6 @@ proxy-groups:
       - 德国 | 🇩🇪 德国 09
       - 德国 | 🇩🇪 德国 10
       - 德国 | 🇩🇪 德国 17
-      - 加拿大 | CA - zhuhai.uk
       - '加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... #1 | ⚡636.7Mbps'
       - 加拿大 | [ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1625... | ⚡759.4Mbps
       - 加拿大 | [Eternity] 🇨🇦CA-178.93.212.126-5137 | 118.171MB | ⚡1001.1Mbps
