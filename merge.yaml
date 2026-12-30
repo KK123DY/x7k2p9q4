@@ -4,9 +4,9 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: railgun-APAC 1 TLS
+- name: railgun-US 1
   type: anytls
-  server: 2ie6kr257osqdnrmhnmsqhfm6au2bcqdakms7rpubtbewasu4bjqtogt.railgun.dnsbot.net
+  server: y34coiwyabvyscn3lovitotxfbem7i3346ge63rnhn6eqsklsqeadajc.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -17,9 +17,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-APAC 2 TLS
+- name: railgun-US 2
   type: anytls
-  server: m7p3vyjxwqpichh3rju4ajwdsa4lp23vk3bc5yhufdqk7r2562bijcjg.railgun.dnsbot.net
+  server: ipinl5h2o7q43j23pc3ij2wtmwubndy3c6c5hvlq4fcphglygbwt4enu.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -30,9 +30,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-APAC 3 TLS
+- name: railgun-US 3
   type: anytls
-  server: wj5vud27grk5ts52wffju7pznmokffwbodjnvojb57xgzxgpko3rbhvb.railgun.dnsbot.net
+  server: 3lmmiug4r3netuy35fm3zpkdr2rkc3psd75hbtiojouuvs6ky4bzmj5e.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -43,9 +43,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-US 1 TLS
+- name: railgun-TW 1
   type: anytls
-  server: nacnf6vvbco633idgurhfrj2b7bw42lwugizvw2obksvwwbqegsb7wob.railgun.dnsbot.net
+  server: edia4il3zr67az2ti7ldogknb4uxxtqy573ajmgjlxrjusm2obky3rsc.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -56,9 +56,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-US 2 TLS
+- name: railgun-TW 2
   type: anytls
-  server: wx24cfp3mdtgoksjm32nu3tsl46whlolrmxxhwmfacgkwwvcdmdeo6lt.railgun.dnsbot.net
+  server: u72olth3bafavkhnygxcv524i23lfotdwbkhighojpc67impagtng6c2.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -69,9 +69,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-US 3 TLS
+- name: railgun-TW 3
   type: anytls
-  server: fxjermpol6p47msgwsfjcaajnrk4v7vudmjwe46avmbqkls4tdvahqdq.railgun.dnsbot.net
+  server: 56fa7pqa4tinnxludwv326ehujmmbov3eay43dj6mfarh5nk6thlcasv.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -82,9 +82,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-TW 1 TLS
+- name: railgun-JP 1
   type: anytls
-  server: nbf7l447yglxfxrn3eh76tf4vx2beo6ty4stx4dkgviurje3usxzg2ep.railgun.dnsbot.net
+  server: 4c2hmwm3ccmqvnauljpvpwzkjskwpt53sfvfjaomo3d6pninkzozvz6o.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -95,9 +95,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-TW 2 TLS
+- name: railgun-JP 2
   type: anytls
-  server: sqqxdf46ffihh3skrxvdxm66fvfb64dbeyaqqwoniaxz5d7ezhbql2q2.railgun.dnsbot.net
+  server: ducfncx5lerl7ord67azi4ub53mpwmiie7j65van2gsjorx6hu62af5s.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -108,9 +108,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-TW 3 TLS
+- name: railgun-JP 3
   type: anytls
-  server: zy3afhu57ihxywitbl4eixah6v3bnhcgxlgl5angqtna4fh5hrg7qwh5.railgun.dnsbot.net
+  server: dfr22kuuw5bz7rqq7tjodudi64wfy4xriq5yy3vdoqgbljm6vs3oicqs.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -121,9 +121,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-JP 1 TLS
+- name: railgun-SG 1
   type: anytls
-  server: gapksoccnplzfix2qy3cl6mekklmgdcm5sw6jxw25ysv3jbtmihaubjb.railgun.dnsbot.net
+  server: 7ezqnefju6on3l5goupty5weizabdjr6dqep42fitwrdnlrhouielxqj.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -134,9 +134,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-JP 2 TLS
+- name: railgun-SG 2
   type: anytls
-  server: zjbpq7hm3me52ff2hdry4qezuycj675a4y7qa5y3itaxhnoa7uiouuyn.railgun.dnsbot.net
+  server: 2twocqxfhego4ljoiu2ixwdqxq3xthtfrhaxtbwofzy4dlg4l7uepbpm.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -147,9 +147,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-JP 3 TLS
+- name: railgun-SG 3
   type: anytls
-  server: badvdmrewlrizluvu7qw3uxxes3myjuvselpgscja7w7ytsbehpp3yui.railgun.dnsbot.net
+  server: 77afha5bzvnvjabg7latdzqbqhpy3ujkuusl66f54vghkc2g2j2mex4k.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -160,9 +160,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-SG 1 TLS
+- name: railgun-Download 1
   type: anytls
-  server: cuuochdersb2drl6g3l3wqbnq4ikoypq64mvilrq2gtkamhkdxoyywke.railgun.dnsbot.net
+  server: j7er7bnim3sj3tf43v4dw2nu53wiv3fhbwcrwmr2jt7ofsnesi3w6ot2.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -173,9 +173,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-SG 2 TLS
+- name: railgun-Download 2
   type: anytls
-  server: izz4otmpe3yijwl5uvlrfnkakr76dwamxta4qccap6y4clp6cvk4w4p2.railgun.dnsbot.net
+  server: xhi5d5nrxmuajszizdjyur26bbmjievj55w5oo7cpr26qgman3fhp7hm.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -186,9 +186,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-SG 3 TLS
+- name: railgun-Download 3
   type: anytls
-  server: wjbtlvzwztjudkydmiomfmmlde4dyxm7qjrnjwk6lem3ytwndzeuivqt.railgun.dnsbot.net
+  server: nzercpo5s3ede5k3ich5rd3o2tidj2hxzndjab6bsbheaemxoey4lchk.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -199,9 +199,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-Download 1 TLS
+- name: railgun-US Fixed 1
   type: anytls
-  server: 3r7oud2a2zyjiny43fwwqlil7rxfojhmn6emnxqbyquccej3z2ouy5qg.railgun.dnsbot.net
+  server: 6jdbo56x37pjtt7uyb4oj6zhad6zuntok7w4yziugemeyteuruwidtgk.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -212,9 +212,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-Download 2 TLS
+- name: railgun-US Fixed 2
   type: anytls
-  server: brraslrw2dfnbm2yzje4cx4wdtdloigrx7nnqcyf6r4xymzywcyvhbdz.railgun.dnsbot.net
+  server: oph5krccovboj2keejjr6arznbf7xii3pd72st7xwmwyllywxjyrzey3.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -225,9 +225,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-Download 3 TLS
+- name: railgun-US Fixed 3
   type: anytls
-  server: lssb2252ql22lcq4zqcgacpvatuauylss7xld3vcf6v44uompjcqhbcj.railgun.dnsbot.net
+  server: 3tahuhn7ki2g6cg27zgcl5dyfkpjlnlk3nnasmft3mwg66gmxnvldlku.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -238,9 +238,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-US Fixed 1 TLS
+- name: railgun-TW Fixed 1
   type: anytls
-  server: ycsyiwx4x7dkn2d7m4ubawyk4ydnci724oqi7cqb2kejzj6w6pkn76cs.railgun.dnsbot.net
+  server: by3xf4us46zme25bgtjmecxaqw4n4ovcyoelyerqitwsbd7tyv2puulo.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -251,9 +251,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-US Fixed 2 TLS
+- name: railgun-TW Fixed 2
   type: anytls
-  server: djqfypdqqanypqkjvme6e2dhpalxkytxhcc7wzjxrhlbgxnj3z2obrs4.railgun.dnsbot.net
+  server: tnxbcqphzvn7a5opwvf5ubs5wbpfz2un265hnbnq4atwhzutixizyypz.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -264,48 +264,9 @@ proxies:
   udp: true
   ip-version: dual
   client-fingerprint: chrome
-- name: railgun-US Fixed 3 TLS
+- name: railgun-TW Fixed 3
   type: anytls
-  server: fnqc3tc2k45fqilvp4axsspzggunms4xyzti6o5ovz34sdvuzluzfdwv.railgun.dnsbot.net
-  port: 443
-  password: ad63b864561f2cb6
-  sni: 90796.default.cloudflare.systems
-  skip-cert-verify: true
-  alpn:
-  - h2
-  - http/1.1
-  udp: true
-  ip-version: dual
-  client-fingerprint: chrome
-- name: railgun-TW Fixed 1 TLS
-  type: anytls
-  server: ldtf2j2ctizufszhryypddumzv6c3veiydu5jnbest4mezhqm3wrp3fp.railgun.dnsbot.net
-  port: 443
-  password: ad63b864561f2cb6
-  sni: 90796.default.cloudflare.systems
-  skip-cert-verify: true
-  alpn:
-  - h2
-  - http/1.1
-  udp: true
-  ip-version: dual
-  client-fingerprint: chrome
-- name: railgun-TW Fixed 2 TLS
-  type: anytls
-  server: thg6v54x2adcdidxua3pshaxthisr3crqbzim7ohyflrs7pbb324tzeu.railgun.dnsbot.net
-  port: 443
-  password: ad63b864561f2cb6
-  sni: 90796.default.cloudflare.systems
-  skip-cert-verify: true
-  alpn:
-  - h2
-  - http/1.1
-  udp: true
-  ip-version: dual
-  client-fingerprint: chrome
-- name: railgun-TW Fixed 3 TLS
-  type: anytls
-  server: u6nogpwxi2ac372waasvhagdm7t3575fr27tfmum35c7l3yfzdmzi7e2.railgun.dnsbot.net
+  server: b6kfmnoehzp3z6pygcgyu4gn5nt6yyo7hhn7lllkguzfuxztcqwf4wax.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -505,30 +466,27 @@ proxy-groups:
 - name: ③Railgun免费10G
   type: select
   proxies:
-  - railgun-APAC 1 TLS
-  - railgun-APAC 2 TLS
-  - railgun-APAC 3 TLS
-  - railgun-US 1 TLS
-  - railgun-US 2 TLS
-  - railgun-US 3 TLS
-  - railgun-TW 1 TLS
-  - railgun-TW 2 TLS
-  - railgun-TW 3 TLS
-  - railgun-JP 1 TLS
-  - railgun-JP 2 TLS
-  - railgun-JP 3 TLS
-  - railgun-SG 1 TLS
-  - railgun-SG 2 TLS
-  - railgun-SG 3 TLS
-  - railgun-Download 1 TLS
-  - railgun-Download 2 TLS
-  - railgun-Download 3 TLS
-  - railgun-US Fixed 1 TLS
-  - railgun-US Fixed 2 TLS
-  - railgun-US Fixed 3 TLS
-  - railgun-TW Fixed 1 TLS
-  - railgun-TW Fixed 2 TLS
-  - railgun-TW Fixed 3 TLS
+  - railgun-US 1
+  - railgun-US 2
+  - railgun-US 3
+  - railgun-TW 1
+  - railgun-TW 2
+  - railgun-TW 3
+  - railgun-JP 1
+  - railgun-JP 2
+  - railgun-JP 3
+  - railgun-SG 1
+  - railgun-SG 2
+  - railgun-SG 3
+  - railgun-Download 1
+  - railgun-Download 2
+  - railgun-Download 3
+  - railgun-US Fixed 1
+  - railgun-US Fixed 2
+  - railgun-US Fixed 3
+  - railgun-TW Fixed 1
+  - railgun-TW Fixed 2
+  - railgun-TW Fixed 3
 - name: ④Enzonic免费100G
   type: select
   proxies:
@@ -543,30 +501,27 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - railgun-APAC 1 TLS
-  - railgun-APAC 2 TLS
-  - railgun-APAC 3 TLS
-  - railgun-US 1 TLS
-  - railgun-US 2 TLS
-  - railgun-US 3 TLS
-  - railgun-TW 1 TLS
-  - railgun-TW 2 TLS
-  - railgun-TW 3 TLS
-  - railgun-JP 1 TLS
-  - railgun-JP 2 TLS
-  - railgun-JP 3 TLS
-  - railgun-SG 1 TLS
-  - railgun-SG 2 TLS
-  - railgun-SG 3 TLS
-  - railgun-Download 1 TLS
-  - railgun-Download 2 TLS
-  - railgun-Download 3 TLS
-  - railgun-US Fixed 1 TLS
-  - railgun-US Fixed 2 TLS
-  - railgun-US Fixed 3 TLS
-  - railgun-TW Fixed 1 TLS
-  - railgun-TW Fixed 2 TLS
-  - railgun-TW Fixed 3 TLS
+  - railgun-US 1
+  - railgun-US 2
+  - railgun-US 3
+  - railgun-TW 1
+  - railgun-TW 2
+  - railgun-TW 3
+  - railgun-JP 1
+  - railgun-JP 2
+  - railgun-JP 3
+  - railgun-SG 1
+  - railgun-SG 2
+  - railgun-SG 3
+  - railgun-Download 1
+  - railgun-Download 2
+  - railgun-Download 3
+  - railgun-US Fixed 1
+  - railgun-US Fixed 2
+  - railgun-US Fixed 3
+  - railgun-TW Fixed 1
+  - railgun-TW Fixed 2
+  - railgun-TW Fixed 3
   - enzonic-Europe 1 · Reality
   - enzonic-Europe 1 · Hysteria2
   - enzonic-Europe 1 · Trojan
@@ -591,30 +546,27 @@ proxy-groups:
   - ③Railgun免费10G
   - ④Enzonic免费100G
   - AUTO
-  - railgun-APAC 1 TLS
-  - railgun-APAC 2 TLS
-  - railgun-APAC 3 TLS
-  - railgun-US 1 TLS
-  - railgun-US 2 TLS
-  - railgun-US 3 TLS
-  - railgun-TW 1 TLS
-  - railgun-TW 2 TLS
-  - railgun-TW 3 TLS
-  - railgun-JP 1 TLS
-  - railgun-JP 2 TLS
-  - railgun-JP 3 TLS
-  - railgun-SG 1 TLS
-  - railgun-SG 2 TLS
-  - railgun-SG 3 TLS
-  - railgun-Download 1 TLS
-  - railgun-Download 2 TLS
-  - railgun-Download 3 TLS
-  - railgun-US Fixed 1 TLS
-  - railgun-US Fixed 2 TLS
-  - railgun-US Fixed 3 TLS
-  - railgun-TW Fixed 1 TLS
-  - railgun-TW Fixed 2 TLS
-  - railgun-TW Fixed 3 TLS
+  - railgun-US 1
+  - railgun-US 2
+  - railgun-US 3
+  - railgun-TW 1
+  - railgun-TW 2
+  - railgun-TW 3
+  - railgun-JP 1
+  - railgun-JP 2
+  - railgun-JP 3
+  - railgun-SG 1
+  - railgun-SG 2
+  - railgun-SG 3
+  - railgun-Download 1
+  - railgun-Download 2
+  - railgun-Download 3
+  - railgun-US Fixed 1
+  - railgun-US Fixed 2
+  - railgun-US Fixed 3
+  - railgun-TW Fixed 1
+  - railgun-TW Fixed 2
+  - railgun-TW Fixed 3
   - enzonic-Europe 1 · Reality
   - enzonic-Europe 1 · Hysteria2
   - enzonic-Europe 1 · Trojan
