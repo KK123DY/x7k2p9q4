@@ -6,7 +6,7 @@ ipv6: false
 proxies:
 - name: railgun-US 1
   type: anytls
-  server: gzllhecymzdxpj724c5dtnvktgd3xc7fxwje7kfvt2xhl7olbawezfd5.railgun.dnsbot.net
+  server: qmgj2l47vufhetju656n4f7toy6vhu2nbufd3mowrx7pb65uep257pjc.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -19,7 +19,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-US 2
   type: anytls
-  server: fdxm7jzgfh7udswlifxfrposh22yqqcc6s5fiwsqnsj3pb7xi7vbsikl.railgun.dnsbot.net
+  server: 2od6zt6nz2kjv4qayaeowq4hw3mtoube5iot24eapkdccqmf3usyuoof.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -32,7 +32,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-US 3
   type: anytls
-  server: 2gyidmva3hylpyyqq2v7ysrqu2kzwzplj62qejhxbfj2g24jwxm77ea7.railgun.dnsbot.net
+  server: 6fm4sig3ppysy2teyi5dh7qhxoz7gunrfw3d5tryybcj2tsbez2snsk3.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -45,7 +45,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-TW 1
   type: anytls
-  server: n6fy4zrxyqlrsszbn7fwgjgy5emu6d4eemom2unhdxbfid4mocrdkf6a.railgun.dnsbot.net
+  server: cev7j4n45d2bwnwqisbvvdzn6g4dpmjrbcmzvgnjyqsz7ugxw3vv6dvg.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -58,7 +58,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-TW 2
   type: anytls
-  server: qaofrk3h2m7xof5deteqqvelx672sk3od6ds25jliamwdkfw5m3ddavo.railgun.dnsbot.net
+  server: tenpuafi7ojl3z3gzg26kbfl74ub27e2vmsq7hdg2bkj6uod3t7gldwz.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -71,7 +71,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-TW 3
   type: anytls
-  server: 4fpot74hsmzfbglbl6hwjvtwoduxebev4vc2woxbpcbpo4vl6sbl5phq.railgun.dnsbot.net
+  server: ir5cdu5ikpu3dojcbonfrhivfrdrc24wj26b7dya4d7oe7ao25jq55rg.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -84,7 +84,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-JP 1
   type: anytls
-  server: xmxk6ugjwb7434v4yzixfzijjmjvkfncgd3tv7x4ddqxkytqm4bsi4mu.railgun.dnsbot.net
+  server: lf3tcy7gw52fwddlqjwwehak7jbxysvvmnftqfwcprdydicqzrxnhdvd.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -97,7 +97,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-JP 2
   type: anytls
-  server: 3lx662cpkpu4ivuiiejzm6hudm2miwll25m44bxv7a33mncoffvtvhui.railgun.dnsbot.net
+  server: gt7z67lpod2f5ua2c4c3irxa63ethsnyiazpht3cphyj2hosbf3qkr6j.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -110,7 +110,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-JP 3
   type: anytls
-  server: vtdyt6gvdebggzwcdo4emd3ucrlhgxw3lqo6mebjpr2zojqrvfhy66uo.railgun.dnsbot.net
+  server: gku3dtnmnkktnem5wwnon3dtgf7bmhdez2qdzp7ywzy2awmtq73fjzhw.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -123,7 +123,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-SG 1
   type: anytls
-  server: 7wtozhtpcin5jmk2unkdna7quxbczxeyb577mydti6rqtxb4r375mlpr.railgun.dnsbot.net
+  server: cwn4tjudhn6y3cipffop7nnadcdstbv5n6kqn3njc2zkg467hwnjfgrc.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -136,7 +136,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-SG 2
   type: anytls
-  server: 2m3fcihlq3dvw5qg6xmsglows7oa23x3c5qwef3ki36rrwfo6dqj6cxe.railgun.dnsbot.net
+  server: yb6qe46zvfnvpllvb5ot7uc27ihqh6iyjg3v24andm3adbjgb2dd52oh.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -149,7 +149,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-SG 3
   type: anytls
-  server: gsechlurfztqc24lxzclt5ev3jxunepz63wjhvlmfql7cpr6eohjhms5.railgun.dnsbot.net
+  server: euxmhao2xc3si3l5nn32mv5ij73maz4wsfcv5ykwy6qvet6mjsemopmp.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -162,7 +162,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-Download 1
   type: anytls
-  server: ht52j4gdwygjnu4mreoju32sxn53syrcwluckoqxzspu5xekj22f45yp.railgun.dnsbot.net
+  server: 24vfduvejftwgc7vblzbfksbugwgh5kkv5iky3aq2v727empsebwetgj.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -175,7 +175,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-Download 2
   type: anytls
-  server: zwvgbd6xq6vesp3yo3fhnckzqhrxvira5gdk25zcyk6344e63f7hxqhj.railgun.dnsbot.net
+  server: 5ajzxxmnrkszmq7quu7exspdur5qkvq6kjnu67zd6xgnudlfpri5aif6.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -188,7 +188,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-Download 3
   type: anytls
-  server: 6w3egw2tzvnpyaggvo4d47y7ayix44pkzqksehbgiq3hqp3svxwvzjxl.railgun.dnsbot.net
+  server: 5ajp2m72ujn5iooj4br3lfbqhdbt3nzifkftwou2lb6zscsyf5jvwhvh.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -201,7 +201,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-US Fixed 1
   type: anytls
-  server: kngfc747waseila6zsfhzfpg5xdgk2dw62c4gfn7naxa5iwfx4x5eu3h.railgun.dnsbot.net
+  server: muhjv3mtehjjiookpb46q5mi2hb6sh6fqtkfy2zpr4vatg2ljquaoipi.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -214,7 +214,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-US Fixed 2
   type: anytls
-  server: 5trkfm6x2jomdfyqlvt7k5g6xeuth52ycotkurld5usubuzrnmj7uvit.railgun.dnsbot.net
+  server: arnuww464hxe4zq4oif6vueouca4rqcijvcwptcwsnobk4pebzm2xwtz.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -227,7 +227,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-US Fixed 3
   type: anytls
-  server: 4umek7n2yc7maxitbv2lhwpixyymvc7bu3iorqm6dntkageelk3hwc7l.railgun.dnsbot.net
+  server: 2tbbl2sh3k3tuczp2cfdemv7e2zv5qjn4iw6robfyp2kh4wfrozegjt7.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -240,7 +240,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-TW Fixed 1
   type: anytls
-  server: 63cmpvz7ym35qdrfzfmcitxheqgrkgiab2ynhu5flvpnzaugwwtobjyy.railgun.dnsbot.net
+  server: 2nanqitk4ejhk4vlvke4utzrlpk6qkckjcxufdawhde7imx67mytghrp.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -253,7 +253,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-TW Fixed 2
   type: anytls
-  server: 4ilcr5j5tiarpfmlknxcfwtz3pq4utsdi5fiaapgdkk47nqkf7wocjad.railgun.dnsbot.net
+  server: lsq2q2jctwhecg7of42jq2bgmjsqo2kq2bk5fsah4ktrhe67ptomwpec.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
@@ -266,7 +266,7 @@ proxies:
   client-fingerprint: chrome
 - name: railgun-TW Fixed 3
   type: anytls
-  server: ihv73kwty676ypctvw2rqsb7sr2urweqlj2mue2zmfts2hnex32nmwmv.railgun.dnsbot.net
+  server: 7mwwxv4v5ttoquy2uds5ve6kh62nqw2mgpnmqjo273iwxx4f75wgyaeg.railgun.dnsbot.net
   port: 443
   password: ad63b864561f2cb6
   sni: 90796.default.cloudflare.systems
